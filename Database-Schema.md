@@ -4,8 +4,8 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 
 #### Implemented
 * [Events](#events)
-* Signups
-* Posts
+* [Signups](#signups)
+* [Posts](#posts)
 * Photos
 * Reviews
 
@@ -27,9 +27,8 @@ The events table will hold an internal log of all user activity on a campaign. E
 #### Data Model
 * Fillable fields - all fields except date fields
 * Relationships 
-  - has one signup
-  - has one post
-
+  - `signup()` - an event has one signup
+  - `post()` - an event has one post
 
 
 ### <a name="signups"></a>Signups
@@ -43,8 +42,23 @@ The events table will hold an internal log of all user activity on a campaign. E
 #### Data Model
 * Fillable fields - all fields except date fields
 * Relationships 
-  - belongs to one event
-  - has many posts
+  - `event()` - a signup has one event.
+  - `posts()` - a signup has many posts.
 
 
+### <a name="posts"></a>Posts
 
+The posts table allow us to use a [polymorphic relationship](https://laravel.com/docs/5.3/eloquent-relationships#polymorphic-relations) between a `Post` and a post sub-type like a `Photo` 
+
+| event_id | signup_id | postable_id | postable_type | created_at | updated_at |
+|----------|-----------|-------------|---------------|------------|------------|
+|  The id of the signup creation event | The id the signup the post lives under | The id of the subtype record |  the subtype model | timestamp | timestamp |
+
+#### Data Model
+* Fillable fields
+  - `event_id` 
+  - `signup_id`
+* Relationships 
+  - `content()` - polymorphic relationship that gets the content of the post sub-type
+  - `event()` - a post belongs to one event
+  - `signup()` - a post belongs to one signup. 

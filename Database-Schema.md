@@ -100,9 +100,3 @@ Holds review log, comments left by admins
   - `content()` - polymorphic relationship that gets the content of the post sub-type
   - `event()` - a post belongs to one event
   - `signup()` - a post belongs to one signup. 
-
-### <a name="future"></a> Future tables
-
-* Tags
-* Tagged_items
-* Reactions/Kudos

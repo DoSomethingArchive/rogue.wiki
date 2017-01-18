@@ -9,6 +9,8 @@
 
 `GET /activity` 
 
+This endpoint is proposed to get all activity data in rogue.
+
 #### Query Parameters
 * **users** (string|csv) optional
   -  separated list of northstar ids of users to filter activity

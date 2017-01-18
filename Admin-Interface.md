@@ -12,11 +12,11 @@
 
 Routes
 Assuming Reportback Inbox Reviewing.
-`/`
-* The homepage of the application. Shows a table for each cause space and lists an overview of each campaign in that cause space and the amount of pending, approved, and rejected items
-`/campaigns/{id}`
-* Campaign overview page
-`/campaigns/{id}/review`
-* Campaign inbox 
-`/signups/{id}`
-* User Signup overview. Instead of a “reportback” overview page. Admins can go to this page to see an specific users signup and review their items.
+* `/`
+  - The homepage of the application. Shows a table for each cause space and lists an overview of each campaign in that cause space and the amount of pending, approved, and rejected items
+* `/campaigns/{id}`
+  - Campaign overview page
+* `/campaigns/{id}/review`
+  - Campaign inbox 
+* `/signups/{id}`
+  - User Signup overview. Instead of a “reportback” overview page. Admins can go to this page to see an specific users signup and review their items.

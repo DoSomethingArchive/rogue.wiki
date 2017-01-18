@@ -8,7 +8,6 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 * [Posts](#posts)
 * [Photos](#photos)
 * [Reviews](#reviews)
-* [Yet to be implemented](#future)
 
 #### Yet to be implemented
 

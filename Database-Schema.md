@@ -20,9 +20,9 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 
 The events table will hold an internal log of all user activity on a campaign. Every atomic event gets logged in this table.
 
-| id           | northstar_id            | event_type        | submission_type     | created_at | updated_at |
-|--------------|-------------------------|-------------------|---------------------|------------|------------| 
-| primary key  | The users northstar_id  | The type of event | User or Admin Event | Timestamp  | Timestamp  |
+| id           | northstar_id            | event_type        | submission_type     | quantity | quantity_pending | why_participated | caption | status | source | remote_addr | reason | created_at | updated_at |
+|--------------|-----------|--------------|----------|---------|----------|-----------|------|------|------|------|-----------|-------------|----------|
+| primary key  | The users northstar_id  | The type of event | User or Admin Event | The quantity submitted | quantity_pending changed or added | why_participated added or changed | The caption added or changed | the status added or changed| The remote address | The reason added or changed| Timestamp  | Timestamp  |
 
 #### Data Model
 * Fillable fields - all fields except date fields

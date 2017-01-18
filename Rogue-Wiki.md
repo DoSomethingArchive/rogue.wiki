@@ -31,5 +31,5 @@ Events are logged when items are created, updated, get reactions, when signups g
 |---------|--------------|
 | [Database Schema](https://github.com/DoSomething/rogue/wiki/Database-Schema) | Overview of database tables and columns. |
 | [API](https://github.com/DoSomething/rogue/wiki/API)  |  API documentation
-| Admin Interface | Admin interface Mocks, Routes, Explanations  |
+| [Admin Interface](https://github.com/DoSomething/rogue/wiki/Admin-Interface) | Admin interface Mocks, Routes, Explanations  |
 | Outstanding Questions |

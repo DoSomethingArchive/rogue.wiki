@@ -6,8 +6,9 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 * [Events](#events)
 * [Signups](#signups)
 * [Posts](#posts)
-* Photos
-* Reviews
+* [Photos](#photos)
+* [Reviews](#reviews)
+* [Yet to be implemented](#future)
 
 #### Yet to be implemented
 
@@ -62,3 +63,47 @@ The posts table allow us to use a [polymorphic relationship](https://laravel.com
   - `content()` - polymorphic relationship that gets the content of the post sub-type
   - `event()` - a post belongs to one event
   - `signup()` - a post belongs to one signup. 
+
+
+### <a name="photos"></a>Photos
+
+Holds all photo posts.
+
+| id | northstar_id | file_url | edited_file_url | caption | status | source | remote_addr | created_at | updated_at |
+|----------|-----------|-------------|---------------|------------|------------|---------|-----------|----------|----------|
+|  primary key | the northstar id of the user the photo belongs to | the url of the original file on s3 | The url of the edited file on s3 | user submitted caption to go with the photo | the reviewed status | the soure of the post | the ip address of where the post was submitted from |  timestamp | timestamp |
+
+#### Data Model
+* Fillable fields
+  - `event_id` 
+  - `signup_id`
+* Relationships 
+  - `content()` - polymorphic relationship that gets the content of the post sub-type
+  - `event()` - a post belongs to one event
+  - `signup()` - a post belongs to one signup. 
+
+
+### <a name="reviews"></a>Reviews
+
+> This table is not very well thought through and is not fully implemented yet. 
+
+Holds review log, comments left by admins
+
+| event_id | signup_id | northstar_id | admin_northstar_id | status | old_status | comment | created_at | updated_at |
+|----------|-----------|-------------|-------------|------------|------------|---------|-----------|----------|
+| The event_id of the post being reviewed | the signup_id the post belongs to | the northstar_id of the user  | The northstar id of the admin | Revised status | the status value before the change | A comment left by the reviewer when reviewing.| Timestamp | Timestamp |
+
+#### Data Model
+* Fillable fields
+  - `event_id` 
+  - `signup_id`
+* Relationships 
+  - `content()` - polymorphic relationship that gets the content of the post sub-type
+  - `event()` - a post belongs to one event
+  - `signup()` - a post belongs to one signup. 
+
+### <a name="future"></a> Future tables
+
+* Tags
+* Tagged_items
+* Reactions/Kudos

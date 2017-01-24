@@ -5,13 +5,25 @@
 | POST /posts | Send a post to Rogue |
 | POST /signups | Send a signup to Rogue|
 
-### Proposed Endpoints
+### Endpoint Outline
 
-`GET /activity` 
+`POST /posts`
+* Used for sending new posts to Rogue
+* Used for updating posts in Rogue.
 
-This endpoint is proposed to get all activity data in rogue.
+`POST /signups`
+* Used for sending new signups to Rogue
+* Used for sending signup updates (i.e, quantity, why participated)
 
-#### Query Parameters
+`POST /reaction`
+
+* Used to send reactions to Rogue
+
+#### `GET /activity`
+
+* Get all activity, with filtering
+
+**Proposed Query Parameters**
 * **users** (string|csv) optional
   -  separated list of northstar ids of users to filter activity
 * **campaigns** (string|csv) optional
@@ -29,7 +41,7 @@ This endpoint is proposed to get all activity data in rogue.
   - Specify if you only want activity of a certain tag i.e good photo, good for sponsor.
   - Not needed until we have multiple types in the system
 
-#### Response
+**Proposed Response**
 
 ```json
 {
@@ -68,3 +80,7 @@ This endpoint is proposed to get all activity data in rogue.
 	]
 }
 ```
+
+`GET /events` 
+* Not needed at the moment but this endpoint would provide a way to get a log of the history of a resource over time. 
+

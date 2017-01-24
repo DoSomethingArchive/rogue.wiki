@@ -4,7 +4,7 @@
 
 Rogue is DoSomething.org’s user activity service. This is as an admin application that allows admin users to review, manage, and organize user activity. It also provides an API for user activity in the collected in the system. 
 
-Last Updated: 1/18/17
+Last Updated: 1/24/17
 
 #### Terms
 

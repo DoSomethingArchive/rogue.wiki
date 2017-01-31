@@ -1,25 +1,38 @@
-### Endpoints
+## Endpoints
 
 | Endpoint | Functionality |
 | -------- | ------------- |
-| POST /posts | Send a post to Rogue |
+| POST /posts | Send a post to Rogue and/or update an existing signup |
+| PUT /reviews | Update a post's (or multiple posts') status when an admin reviews the post(s) | 
 | POST /signups | Send a signup to Rogue|
 
-### Endpoint Outline
+## Endpoint Outline
 
-`POST /posts`
+### `POST /posts`
 * Used for sending new posts to Rogue
-* Used for updating posts in Rogue.
+* Used for updating posts and/or signups in Rogue
 
-`POST /signups`
+#### Required parameters 
+- northstar_id
+- campaign_id
+- campaign_run_id 
+
+### `PUT /reviews` 
+* Used for updating a post's (or multiple posts') status when an admin reviews the post(s)
+
+#### Required parameters
+- rogue_event_id
+- status 
+
+### `POST /signups`
 * Used for sending new signups to Rogue
 * Used for sending signup updates (i.e, quantity, why participated)
 
-`POST /reaction`
+### `POST /reaction`
 
 * Used to send reactions to Rogue
 
-#### `GET /activity`
+### `GET /activity`
 
 * Get all activity, with filtering
 

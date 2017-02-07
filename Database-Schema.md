@@ -24,6 +24,15 @@ The events table will hold an internal log of all user activity on a campaign. E
 |--------------|-----------|--------------|----------|---------|----------|-----------|------|------|------|------|-----------|-------------|----------|
 | primary key  | The users northstar_id  | The type of event | User or Admin Event | The quantity submitted | quantity_pending changed or added | why_participated added or changed | The caption added or changed | the status added or changed| The remote address | The reason added or changed| Timestamp  | Timestamp  |
 
+**Event Types**
+* create_signup
+* update_signup (TEMP)
+* post_photo
+* update_why
+* update_quantity
+* reaction
+* review
+
 #### Data Model
 * Fillable fields - all fields except date fields
 * Relationships 

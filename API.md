@@ -60,7 +60,7 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
 
 ```json
 {
-  "data": [
+  "data" : [
     {
       "signup_id" : 4,
       "signup_event_id" : 6,
@@ -96,7 +96,7 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
           }
         ]
       }
-      "events": {
+      "events" : {
         "data" : [
           {
             "event_id" : 4, 
@@ -109,7 +109,7 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
             "status" : null,
             "source" : "phoenix-web",
             "remote_addr" : null,
-            "reason" (or "comment" as it is called in the reviews table) : null,
+            "reason" : null,
             "created_at": "2017-01-09 20:10:54",
             "updated_at": "2017-01-09 20:10:54",
           },
@@ -124,7 +124,7 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
             "status": "pending",
             "source" : "phoenix-web",
             "remote_addr": "23.235.46.21",
-            "reason" (or "comment" as it is called in the reviews table) : null,
+            "reason" : null,
             "created_at": "2017-01-10 21:10:54",
             "updated_at": "2017-01-10 21:10:54",
           },
@@ -139,7 +139,7 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
             "status": null,
             "source" : "phoenix-web",
             "remote_addr": null,
-            "reason" (or "comment" as it is called in the reviews table) : null,
+            "reason" : null,
             "created_at": "2017-01-11 12:10:54",
             "updated_at": "2017-01-11 12:10:54",
           },

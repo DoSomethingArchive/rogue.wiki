@@ -95,7 +95,7 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
             }
           }
         ]
-      }
+      },
       "events" : {
         "data" : [
           {

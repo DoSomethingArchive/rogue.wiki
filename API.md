@@ -77,10 +77,10 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
       "posts": {
         "data": [
           {
-            "post_id": 3,
+            "postable_id": 3,
             "post_event_id": 19,
             "submission_type": "user",
-            "type": "photo",
+            "postable_type": "photo",
             "content": {
               "media": {
                 "url": "https://s3",
@@ -102,8 +102,8 @@ For full documentation, refer to the [Rogue documentation file](https://github.c
             "event_id" : 4, 
             "event_type" : "signup",
             "submission_type" : "user",
-            "quanity": null,
-            "quanity_pending": 20,
+            "quantity": null,
+            "quantity_pending": 20,
             "why_participated": "This campaign is very important to me",
             "caption": null,
             "status" : null,

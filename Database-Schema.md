@@ -46,7 +46,7 @@ The signups table is the top-level container for all user activity. It holds a u
 
 ### <a name="posts"></a>Posts
 
-The posts table allow us to use a [polymorphic relationship](https://laravel.com/docs/5.3/eloquent-relationships#polymorphic-relations) between a `Post` and a post sub-type like a `Photo` 
+The posts table holds all the posts under a signup. 
 
 | id | signup_id | northstar_id | url | caption | status | source | remote_addr | created_at | updated_at |
 | -- | --------- | ------------ | --- | ------- | ------ | ------ | ----------- | ---------- | ---------- |

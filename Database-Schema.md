@@ -5,95 +5,63 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 #### Implemented
 * [Events](#events)
 * [Signups](#signups)
-* [Posts](#posts)
-* [Photos](#photos)
+* [Posts](#posts) 
 * [Reviews](#reviews)
+* Reactions/Kudos
 
 #### Yet to be implemented
 
 * Tags
 * Tagged_items
-* Reactions/Kudos
-
 
 ### <a name="events"></a>Events
 
-The events table will hold an internal log of all user activity on a campaign. Every atomic event gets logged in this table.
+The events table will hold an internal log of all user activity on a campaign. Every atomic event gets logged in this table. Events get created by when and "eventable" model (a model that we track events for) gets saved. 
 
-| id           | northstar_id            | event_type        | submission_type     | quantity | quantity_pending | why_participated | caption | status | source | remote_addr | reason | created_at | updated_at |
-|--------------|-----------|--------------|----------|---------|----------|-----------|------|------|------|------|-----------|-------------|----------|
-| primary key  | The users northstar_id  | The type of event | User or Admin Event | The quantity submitted | quantity_pending changed or added | why_participated added or changed | The caption added or changed | the status added or changed| The remote address | The reason added or changed| Timestamp  | Timestamp  |
 
-**Event Types**
-* create_signup
-* update_signup (TEMP)
-* post_photo
-* update_why
-* update_quantity
-* reaction
-* review
+| id           | eventable_id            | eventable_type | content
+|--------------|-------------------------|----------------|-----------------|
+| primary key  | The id of the thing that made the event | The type of thing that made the event| A json object describing the content that was inserted into the table.| 
 
 #### Data Model
 * Fillable fields - all fields except date fields
 * Relationships 
-  - `signup()` - an event has one signup
-  - `post()` - an event has one post
+  - `eventable()` - Events have a polymorphic relationship with posts, signups, reviews, and reactions.
 
 
 ### <a name="signups"></a>Signups
 
-The events table will hold an internal log of all user activity on a campaign. Every atomic event gets logged in this table.
+The signups table is the top-level container for all user activity. It holds a users signup record and that relates to all the posts under it.
 
-| id | event_id | northstar_id | campaign_id | campaign_run_id | quantity | quantity_pending | why_participated | created_at | updated_at |
+| id | northstar_id | campaign_id | campaign_run_id | quantity | quantity_pending | why_participated | source | created_at | updated_at |
 |------|------|------|-------|-------|-------|-------|-------|-------|-------|
-| primary key  | The id of the signup creation event   | The user's northstar id | the campaign node id | The campaign run node id | Overall approved quantity the user submits. | An unapproved quantity value. | Users submission for why they participated | Timestamp  | Timestamp  |
+| primary key  | The user's northstar id | the campaign node id | The campaign run node id | Overall approved quantity the user submits. | An unapproved quantity value. | Users submission for why they participated | The signup source | Timestamp  | Timestamp  |
 
 #### Data Model
 * Fillable fields - all fields except date fields
 * Relationships 
-  - `event()` - a signup has one event.
-  - `posts()` - a signup has many posts.
+  - `events()` - A signup has many events.
+  - `posts()` - A signup has many posts.
 
 
 ### <a name="posts"></a>Posts
 
 The posts table allow us to use a [polymorphic relationship](https://laravel.com/docs/5.3/eloquent-relationships#polymorphic-relations) between a `Post` and a post sub-type like a `Photo` 
 
-| event_id | signup_id | postable_id | postable_type | created_at | updated_at |
-|----------|-----------|-------------|---------------|------------|------------|
-|  The id of the signup creation event | The id the signup the post lives under | The id of the subtype record |  the subtype model | timestamp | timestamp |
+| id | signup_id | northstar_id | url | caption | status | source | remote_addr | created_at | updated_at |
+| -- | --------- | ------------ | --- | ------- | ------ | ------ | ----------- | ---------- | ---------- |
+| Primary Key | The signup id that this post belongs to | The northstar id of the user who owns the post | A url to the content (i.e file url for photos) | The content caption | The review status | The submission source | The Remote address of the submission | Timestamp | Timestamp |
 
 #### Data Model
-* Fillable fields
-  - `event_id` 
-  - `signup_id`
+* Fillable fields - all fields
 * Relationships 
-  - `content()` - polymorphic relationship that gets the content of the post sub-type
-  - `event()` - a post belongs to one event
+  - `events()` - A post has many events.
   - `signup()` - a post belongs to one signup. 
-
-
-### <a name="photos"></a>Photos
-
-Holds all photo posts.
-
-| id | northstar_id | file_url | edited_file_url | caption | status | source | remote_addr | created_at | updated_at |
-|----------|-----------|-------------|---------------|------------|------------|---------|-----------|----------|----------|
-|  primary key | the northstar id of the user the photo belongs to | the url of the original file on s3 | The url of the edited file on s3 | user submitted caption to go with the photo | the reviewed status | the soure of the post | the ip address of where the post was submitted from |  timestamp | timestamp |
-
-#### Data Model
-* Fillable fields
-  - `event_id` 
-  - `signup_id`
-* Relationships 
-  - `content()` - polymorphic relationship that gets the content of the post sub-type
-  - `event()` - a post belongs to one event
-  - `signup()` - a post belongs to one signup. 
-
+  - `review()` - A post has one review.
 
 ### <a name="reviews"></a>Reviews
 
-> This table is not very well thought through and is not fully implemented yet. 
+> This table documentation is out of date. 
 
 Holds review log, comments left by admins
 

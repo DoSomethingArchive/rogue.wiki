@@ -7,7 +7,7 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 * [Signups](#signups)
 * [Posts](#posts) 
 * [Reviews](#reviews)
-* Reactions/Kudos
+* [Reactions]/Kudos (#reactions)
 
 #### Yet to be implemented
 
@@ -61,19 +61,21 @@ The posts table holds all the posts under a signup.
 
 ### <a name="reviews"></a>Reviews
 
-> This table documentation is out of date. 
-
 Holds review log, comments left by admins
 
-| event_id | signup_id | northstar_id | admin_northstar_id | status | old_status | comment | created_at | updated_at |
+| signup_id | northstar_id | admin_northstar_id | status | old_status | comment | created_at | updated_at | post_id |
 |----------|-----------|-------------|-------------|------------|------------|---------|-----------|----------|
-| The event_id of the post being reviewed | the signup_id the post belongs to | the northstar_id of the user  | The northstar id of the admin | Revised status | the status value before the change | A comment left by the reviewer when reviewing.| Timestamp | Timestamp |
+| the signup_id the post belongs to | the northstar_id of the user  | The northstar id of the admin | Revised status | the status value before the change | A comment left by the reviewer when reviewing.| Timestamp | Timestamp | The post_id the review belongs to |
 
 #### Data Model
 * Fillable fields
-  - `event_id` 
   - `signup_id`
+  - `northstar_id`
+  - `admin_northstar_id`
+  - `status`
+  - `old_status`
+  - `comment`
+  - `post_id`
 * Relationships 
-  - `content()` - polymorphic relationship that gets the content of the post sub-type
-  - `event()` - a post belongs to one event
-  - `signup()` - a post belongs to one signup. 
+  - `evenst()` - each review has events.
+  - `post()` - each review belongs to a post.

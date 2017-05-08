@@ -7,7 +7,7 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 * [Signups](#signups)
 * [Posts](#posts) 
 * [Reviews](#reviews)
-* [Reactions] (#reactions)
+* [Reactions/Kudos](#reactions)
 
 #### Yet to be implemented
 

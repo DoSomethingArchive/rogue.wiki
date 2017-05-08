@@ -63,9 +63,9 @@ The posts table holds all the posts under a signup.
 
 The reactions table holds all the reactions a post has.
 
-| id | northstar_id | post_id | created_at | updated_at | deleted_at |
-| -- | --------- | ------------ | --- | ------- | ------ | ------ | ----------- | ---------- | ---------- |
-| Primary Key | The northstar_id of the user who owns the post | The post_id of the post that reaction belongs to | Timestamp | Timestamp | Timestamp of when (if) the post was "unliked" |
+| id | northstar_id | post_id | created_at | updated_at | deleted_at | 
+|----------|-----------|-------------|-------------|------------|------------|---------|-----------|----------|
+| Primary Key | The northstar_id of the user who owns the post  | The post_id of the post that reaction belongs to | Timestamp | Timestamp| Timestamp of when (if) the post was "unliked"| 
 
 #### Data Model
 * Fillable fields

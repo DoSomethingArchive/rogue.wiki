@@ -7,7 +7,7 @@ For reference, a spreadsheet that visualizes the database schema - https://docs.
 * [Signups](#signups)
 * [Posts](#posts) 
 * [Reviews](#reviews)
-* [Reactions]/Kudos (#reactions)
+* [Reactions/Kudos] (#reactions)
 
 #### Yet to be implemented
 
@@ -63,6 +63,44 @@ The posts table holds all the posts under a signup.
 
 Holds review log, comments left by admins
 
+| id | signup_id | northstar_id | admin_northstar_id | status | old_status | comment | created_at | updated_at | post_id |
+|----------|-----------|-------------|-------------|------------|------------|---------|-----------|----------|
+| Primary Key | the signup_id the post belongs to | the northstar_id of the user  | The northstar id of the admin | Revised status | the status value before the change | A comment left by the reviewer when reviewing.| Timestamp | Timestamp | The post_id the review belongs to |
+
+#### Data Model
+* Fillable fields
+  - `signup_id`
+  - `northstar_id`
+  - `admin_northstar_id`
+  - `status`
+  - `old_status`
+  - `comment`
+  - `post_id`
+* Relationships 
+  - `events()` - each review has events.
+  - `post()` - each review belongs to a post.
+
+### <a name="posts"></a>Reactions/Kudos
+
+The reactions table holds all the reactions a post has.
+
+| id | northstar_id | post_id | created_at | updated_at | deleted_at 
+| -- | --------- | ------------ | --- | ------- | ------ | ------ | ----------- | ---------- | ---------- |
+| Primary Key | The northstar_id of the user who owns the post | The post_id of the post that reaction belongs to | Timestamp | Timestamp | Timestamp of when (if) the post was "unliked" |
+
+#### Data Model
+* Fillable fields
+  - `northstar_id`
+  -  `post_id`
+* Relationships 
+  - `events()` - A reaction has many events.
+  - `post()` - A reaction belongs to a post.  
+  - `review()` - A post has one review.
+
+### <a name="reviews"></a>Reviews
+
+Holds review log, comments left by admins
+
 | signup_id | northstar_id | admin_northstar_id | status | old_status | comment | created_at | updated_at | post_id |
 |----------|-----------|-------------|-------------|------------|------------|---------|-----------|----------|
 | the signup_id the post belongs to | the northstar_id of the user  | The northstar id of the admin | Revised status | the status value before the change | A comment left by the reviewer when reviewing.| Timestamp | Timestamp | The post_id the review belongs to |
@@ -77,5 +115,5 @@ Holds review log, comments left by admins
   - `comment`
   - `post_id`
 * Relationships 
-  - `evenst()` - each review has events.
+  - `events()` - each review has events.
   - `post()` - each review belongs to a post.

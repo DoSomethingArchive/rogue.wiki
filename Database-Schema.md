@@ -65,7 +65,7 @@ The reactions table holds all the reactions a post has.
 
 | northstar_id | post_id | created_at | updated_at | deleted_at |
 |----------|-----------|-------------|-------------|------------|
-| The northstar_id of the user who owns the post | The post_id of the post that reaction belongs to   | Timestamp | Timestamp | Timestamp of when (if) the post was soft deleted | 
+| The northstar_id of the user who owns the post | The post_id of the post that reaction belongs to   | Timestamp | Timestamp | Timestamp of when (if) the reaction was soft deleted | 
 
 #### Data Model
 * Fillable fields

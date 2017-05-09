@@ -1,9 +1,6 @@
 #### Outstanding questions
-* Overall would like to discuss the tagging system a little more. I’m not sure how it works with events/signups etc
 * Performance issues with an infinite event table? 
 * Dealing with pre-signup activity (support vs sign up if we want to count it separately -- data team) 
-* Where do we find the first submitted
-* Messaging example need: pulling date for RB submission to trigger email
 
 #### Common data questions we’ll need to answer: 
 * How many RBs did we get yesterday?

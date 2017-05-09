@@ -8,11 +8,6 @@
 * [Reactions/Kudos](#reactions)
 * [Tagging](#tags)
 
-#### Yet to be implemented
-
-* Tags
-* Tagged_items
-
 ### <a name="events"></a>Events
 
 The events table will hold an internal log of all user activity on a campaign. Every atomic event gets logged in this table. Events get created by when and "eventable" model (a model that we track events for) gets saved. 

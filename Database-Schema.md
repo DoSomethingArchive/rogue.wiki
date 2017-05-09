@@ -6,6 +6,7 @@
 * [Posts](#posts) 
 * [Reviews](#reviews)
 * [Reactions/Kudos](#reactions)
+* [Tagging](#tags)
 
 #### Yet to be implemented
 
@@ -93,3 +94,11 @@ Holds review log, comments left by admins
 * Relationships 
   - `events()` - each review has events.
   - `post()` - each review belongs to a post.
+
+### <a name="tags"></a>Tags
+
+The tagging system uses the [Laravel-Tagging](https://github.com/rtconner/laravel-tagging) package. This package adds three tables `tagging_tag_groups`, `tagging_tagged`, and `tagging_tags`.
+
+Using this package we set up a polymorphic relationship between Posts (a post is 'taggable') and Tags.  
+
+Please refer to the [documentation](https://github.com/rtconner/laravel-tagging/tree/laravel-5) for more detail on this package, the tables it creates, and the functionality it provides. 

@@ -29,6 +29,9 @@ Possible statuses:
 
 Events are logged when items are created, updated, get reactions, when signups get created, etc etc. Events track everything that happens throughout the system.
 
+* **Tags**
+Post can be "tagged" for better categorization in the system. The tagging system built using [Laravel-Tagging](https://github.com/rtconner/laravel-tagging). 
+
 
 #### Stack 
 

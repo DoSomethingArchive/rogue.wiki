@@ -6,7 +6,7 @@ Rogue is DoSomething.org’s user activity service. This is as an admin applicat
 
 Last Updated: 3/30/17
 
-#### Terms
+#### Terminology
 
 * **Signup**
 
@@ -14,7 +14,16 @@ A sign-up is the container for all user activity on a campaign.
 
 * **Posts**
 
-Atomic pieces of content that a user could submit throughout their engagement with the campaign.
+Atomic pieces of content that a user could submit throughout their engagement with the campaign. A signup owns multiple posts. 
+
+* **Status**
+
+Reviewed status of a post. 
+
+Possible statues:
+`pending`: The post has not yet been reviewed. When a post first gets submitted to rogue, it gets a pending status.
+`accepted`: The post has been reviewed by and admin and accepted. 
+`rejected`: The post has been reviewed by and admin and rejected. 
 
 * **Events**
 

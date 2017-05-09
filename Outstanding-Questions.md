@@ -9,6 +9,13 @@
 * Tracking SMS specific Signup data: SMS Signups may contain different keywords, or may correspond to a Broadcast ID --
  see [gambit](https://github.com/DoSomething/gambit/blob/4.2.1/app/models/Signup.js#L32)
 * Tracking Campaign specific Signup data: is there still a need to collect a user's school, or address, like the Phoenix-Ashes Signup Data Form would be used for?
+* **Gladiator:** Will the switch to Rogue work the same as for Gambit (due to the proxy endpoints)?
+* **Phoenix-Next:** Can (1) disable posting RB to P-A & (2) using RB data from Rogue (Gallery) happen post-launch? (Since P-N uses the proxy endpoints?)
+* **Data**:
+   - What query parameters are available on the Rogue API to support the mechanisms of periodically getting new data (paginated, timestamps, etc)?
+   - How often will we need to get data prior to going live (during periodic scrape period) and when going live? Is it 6 hours, 4 hours ? 
+   - Cross application checklist for launch
+   - Environments available for testing prior to launch -- are all applications have a Thor instance that is up to date?
 
 #### Common data questions we’ll need to answer: 
 * How many RBs did we get yesterday?

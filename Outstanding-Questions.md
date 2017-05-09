@@ -1,6 +1,12 @@
 #### Outstanding questions
 * Performance issues with an infinite event table? 
 * Dealing with pre-signup activity (support vs sign up if we want to count it separately -- data team) 
+* What is the business logic around messaging (for integration with blink)? An outline of what we understand so far:  
+   - When a user signs up
+   - When a user submits a post
+   - When a post gets reviewed
+   - When a post gets a reaction (each reaction? some threshold?) 
+
 
 #### Common data questions we’ll need to answer: 
 * How many RBs did we get yesterday?

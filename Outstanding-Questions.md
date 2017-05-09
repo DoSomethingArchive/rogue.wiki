@@ -6,7 +6,9 @@
    - When a user submits a post
    - When a post gets reviewed
    - When a post gets a reaction (each reaction? some threshold?) 
-
+* Tracking SMS specific Signup data: SMS Signups may contain different keywords, or may correspond to a Broadcast ID --
+ see [gambit](https://github.com/DoSomething/gambit/blob/4.2.1/app/models/Signup.js#L32)
+* Tracking Campaign specific Signup data: is there still a need to collect a user's school, or address, like the Phoenix-Ashes Signup Data Form would be used for?
 
 #### Common data questions we’ll need to answer: 
 * How many RBs did we get yesterday?

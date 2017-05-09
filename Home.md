@@ -18,9 +18,7 @@ Atomic pieces of content that a user could submit throughout their engagement wi
 
 * **Status**
 
-Reviewed status of a post. 
-
-Possible statuses:
+Reviewed status of a post. Possible statuses:
 - `pending`: The post has not yet been reviewed. When a post first gets submitted to rogue, it gets a pending status.
 - `accepted`: The post has been reviewed by and admin and accepted. 
 - `rejected`: The post has been reviewed by and admin and rejected. 

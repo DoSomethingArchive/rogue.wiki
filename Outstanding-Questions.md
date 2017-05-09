@@ -14,8 +14,8 @@
 * **Data**:
    - What query parameters are available on the Rogue API to support the mechanisms of periodically getting new data (paginated, timestamps, etc)?
    - How often will we need to get data prior to going live (during periodic scrape period) and when going live? Is it 6 hours, 4 hours ? 
-   - Cross application checklist for launch
-   - Environments available for testing prior to launch -- are all applications have a Thor instance that is up to date?
+- Environments available for testing prior to launch -- are all applications have a Thor instance that is up to date?
+- Cross application checklist for launch
 
 #### Common data questions we’ll need to answer: 
 * How many RBs did we get yesterday?

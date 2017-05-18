@@ -10,7 +10,7 @@ Last Updated: 5/9/17
 
 * **Signup**
 
-A sign-up is the container for all user activity on a campaign.
+A sign-up is the container for all user activity on a campaign. Thus, `quantity` and `why_participated` live on the signup. 
 
 * **Posts**
 

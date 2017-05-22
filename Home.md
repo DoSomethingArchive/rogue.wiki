@@ -31,6 +31,9 @@ Events are logged when items are created, updated, get reactions, when signups g
 
 Posts can be "tagged" for better categorization in the system. Using tags we will be able to sort posts by tags like "good photo", "good for sponsor", etc. There is no defined set of tags at the moment. The tagging system built using [Laravel-Tagging](https://github.com/rtconner/laravel-tagging). 
 
+#### Phoenix Terminology -> Rogue Terms
+
+* Reportbacks - We can determine if a user has reported back or not by seeing if they have at least one post under their signup. Posts more directly correlated with what `reportback_files` were in Phoenix-ashes. So, the first post proves they reportedback, subsequent posts are just more reportback files. 
 
 #### Stack 
 

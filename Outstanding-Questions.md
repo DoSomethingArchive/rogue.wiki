@@ -17,11 +17,19 @@
 - Cross application checklist for launch
 
 #### Common data questions we’ll need to answer: 
-* How many RBs did we get yesterday?
+* How many RBs did we get yesterday? 
+  - We can grab signups based on when they were updated and see if they have posts under their signups created the day before. 
 * How many users signed up for that campaign?
+  - We can grab all signups for a campaign using the `signups` table or the `/activity` endpoint. 
 * Of the X number of users who signed up for this campaign, how many came via mobile and how many came via web?
+  - We store `source` on the signup.
 * Did anyone sign up for this campaign via a partner source?
+  - This should be stored in the `source` column on the signup
 * What was the reportback rate?
+  - A reportback can be defined as any signup that has at least on post under it. Using the number of signups with post against the total number of signups should give us the reportback rate.
 * Did more people reportback via mobile or via web?
+  - We store a `source` on posts that will show if the post came from mobile or web. 
 * Did a lot of people sign up on web and then report back via mobile or vice versa?
+  - We can determine this using the `source` on the signup vs the `source` on the posts under the signup. 
 * How does tracking quantity work? 
+  - We store quantity on the signup. The `quantity` column will store the total quantity for that signup. 

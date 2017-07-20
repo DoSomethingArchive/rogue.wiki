@@ -3,3 +3,7 @@
 [Rogue Keeper Upper](https://docs.google.com/document/d/1yIVlVgJrjiSwg-qSp5tzfvxHm51GmJpMhFMt-nOCIdI/edit)
 
 [Rogue image cropper command](https://docs.google.com/document/d/1Xy-nlkZc8b3fGMlsqTgrUapvHqVy9lwWpq5Rf5oOLR0/edit)
+
+[Rogue Admin 101](https://docs.google.com/document/d/1wpwwSWmYBIXwt5RKVCJkBZIMDXyZRza22527CW6eTdY/edit#)
+
+[LOOKER IN THE ERA OF ROGUE](https://docs.google.com/a/dosomething.org/document/d/1Ryp8sKP2QIppovCcZ7e0dByBfk3ps6I3pOs8xSRKsUI/edit?usp=sharing)

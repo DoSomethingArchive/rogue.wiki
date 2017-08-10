@@ -8,6 +8,10 @@
 
 ![Rogue Single Review](https://lh3.googleusercontent.com/T2VlJisyjUm4kZOTjoG-7KH-HVNZ9L6QKh9lGyMbGCgdBQ-agU_zF04a0oT2ET8C15T-b_mR17i6GCTc-qUbBJVesyVeNTh1xE_uXIcS_UA819I5fh6TU_PaR--IhkButcK0gHyZNbuoF8cWYKgRO8EwwfwZODrDgoooivEBSH4YzduKQ84UMHpkOy2_Nkcedzs__4S-tVTtTglPqYpyhv0jzZwrbeR9rpRTHmTt_pdX9u0o-lXZ5ww3VgMbzzZLzjURCMTTDDyvFM75t6zvCIAXqN_jZpdgcuQ6EhUmiwMmPfWu1jkllnOKj5z44ShrQV5fGUKiqbz-5LDBW_fN-H1wvT6MJOulfDJhhx94N3aSV5L__TO-hzvqJchNlzFefTRMFvpkcjnC4KW3ta8p-qu6Q41JpyCmVYNSNmVdlpH49WcvS870tuNo25hBc_n5HZAGpCACet1GgWd0faY5M4abNMUugctsOy6GNXqoXqFnCUI8VAilpEopOWe-DE_oneT90opfPGvr4RlGbumpUEiuKxZad0u79jjCIJa018iYpU6r3ye_6aOHzfJ_6yscIbSmNO3e=w2560-h1350)
 
+#### Rogue Search View
+![searchuserrbs](https://user-images.githubusercontent.com/2658867/29185957-f71a791c-7dd8-11e7-88d0-4174820ea10b.png)
+
+
 #### Routes
 
 Routes

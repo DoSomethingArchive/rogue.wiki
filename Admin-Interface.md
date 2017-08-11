@@ -13,8 +13,6 @@
 
 ![screen shot 2017-08-11 at 11 01 14 am](https://user-images.githubusercontent.com/2658867/29223177-a4463f44-7e93-11e7-8db3-a8da5727e09a.png)
 
-![screen shot 2017-08-11 at 11 01 14 am](https://user-images.githubusercontent.com/2658867/29223177-a4463f44-7e93-11e7-8db3-a8da5727e09a.png)
-
 
 #### Routes
 

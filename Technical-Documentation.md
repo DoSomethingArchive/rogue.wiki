@@ -9,3 +9,5 @@ Here are some frequently used documents, but there are more in [this Google Driv
 [Rogue Admin 101](https://docs.google.com/document/d/1wpwwSWmYBIXwt5RKVCJkBZIMDXyZRza22527CW6eTdY/edit#)
 
 [Looker in the Era of Rogue](https://docs.google.com/a/dosomething.org/document/d/1Ryp8sKP2QIppovCcZ7e0dByBfk3ps6I3pOs8xSRKsUI/edit?usp=sharing)
+
+[Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)

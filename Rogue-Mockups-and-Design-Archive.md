@@ -1,6 +1,6 @@
 ## Abstract
 
-Rogue has been set up in Abstract (Github for design) to make it easier to find the most up to date mockups and collect iterations and feedback about features. Each project consists of a [Master branch](https://share.goabstract.com/9491a871-9c4e-4f0f-be32-ccd3bd72b3c1) and then various feature branches that are in development. There are three important files in each of our projects.
+Rogue has been set up in [Abstract](https://www.goabstract.com/) (Github for design) to make it easier to find the most up to date mockups and collect iterations and feedback about features. Each project consists of a [Master branch](https://share.goabstract.com/9491a871-9c4e-4f0f-be32-ccd3bd72b3c1) and then various feature branches that are in development. There are three important files in each of our projects.
 
 
 * #### Master

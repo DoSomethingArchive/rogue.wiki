@@ -35,7 +35,7 @@ Posts can be "tagged" for better categorization in the system. Using tags we wil
 
 #### Phoenix Terminology -> Rogue Terms
 
-* Reportbacks - We can determine if a user has reported back or not by seeing if they have at least one post under their signup. Posts more directly correlated with what `reportback_items` were in Phoenix-ashes. So, the first post proves they reportedback, subsequent posts are just more reportback items. 
+* Reportbacks - We can determine if a user has reported back or not by seeing if they have at least one post under their signup. Posts more directly correlate with what `reportback_items` were in Phoenix-ashes. So, the first post proves they reportedback, subsequent posts are just more reportback items. 
 
 #### Stack 
 

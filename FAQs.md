@@ -3,10 +3,10 @@ notes:
 *something about reportback/post terminology -- should it go into the whole reportback and reportback file stuff? probably
 * 
 
-### Does campaign activity still save in Phoenix-ashes?
+### Q: Does campaign activity still save in Phoenix-ashes?
 No; signups, submission activity (new term: posts, former term: reportbacks), kudos all live in Rogue now. You should never go to Phoenix-ashes for campaign activity.
 
-### Rogue is getting signups and submissions (posts) from all sources?
+### Q: Rogue is getting signups and submissions (posts) from all sources?
 Yes; Rogue gets signups and submission activity (new term: posts, former term: reportbacks) from all sources.
 
 ### Q: How does quantity work?

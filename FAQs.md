@@ -12,7 +12,7 @@ As you can see from the example above, there is only one quantity. This was set 
 
 ### Q: But isn't having one quantity confusing since we're asking members to make multiple submissions, especially for collection campaigns?
 
-Yes, it is confusing! We had to mirror the way it formerly worked in Phoenix-ashes to get everything to work. We also needed to make sure we were in a place to be able to change what the member experiences when submitting their quantity (Phoenix-next work). 
+Yes, it is confusing! We had to mirror the way it formerly worked in Phoenix-ashes to get everything to work with the existing infrastructure that we had. We needed to make sure we were in a place to be able to change what the member experiences when submitting their quantity (Phoenix-next work). 
 
 Now that Rogue and Phoenix-next are ready, we have the necessary foundation to make changes to how quantity works that makes the most sense for the member and us. Team Bleed is ready and excited to make these changes to improve the user flow and to have more accurate data reporting.
 

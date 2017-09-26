@@ -29,7 +29,7 @@ _An example of what this could look like:_
 * 3rd Submission: 22 quantity --> New Quantity = 45 + 55 + 22 = 122
 * Total Quantity: 122
 
-### Q: Should I be using the term... reportback anymore?
+### Q: Should I be using the term reportback anymore?
 Starting January 2018, don't use the term "reportback" anymore! "Reportbacks" will now be referred to as "Actions." Here's some ways you could use it:
 
 * _"A user has completed 2 actions, Tweeting a Senator and submitting a Spotify Playlist"_

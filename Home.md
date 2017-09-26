@@ -29,7 +29,7 @@ Reviewed status of a post. Possible statuses:
 
 Events are logged when items are created, updated, get reactions, when signups get created, etc etc. Events track everything that happens throughout the system.
 
-Rogue timestamps are stored & returned in UTC time, which is 4 hours ahead of EST. (i.e., `created_at`,`updated_at)
+Rogue timestamps are stored & returned in UTC time, which is 4 hours ahead of EST. (i.e., `created_at`,`updated_at')
 
 * **Tags**
 

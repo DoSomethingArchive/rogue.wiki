@@ -11,3 +11,5 @@ Here are some frequently used documents, but there are more in [this Google Driv
 [Looker in the Era of Rogue](https://docs.google.com/a/dosomething.org/document/d/1Ryp8sKP2QIppovCcZ7e0dByBfk3ps6I3pOs8xSRKsUI/edit?usp=sharing)
 
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
+
+[Rogue State of the Union](https://docs.google.com/presentation/d/1HZAWZzD8IG3iOVGPUxAcFHFB1355JbOlxkdTzV0MLs4/edit#slide=id.g2580aeafef_0_266)

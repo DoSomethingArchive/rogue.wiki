@@ -1,4 +1,4 @@
-## Q: How does quantity work?
+### Q: How does quantity work?
 Quantity lives on the signup - in other words, there is only one quantity for a member for their action. Rogue does not add anything together.
 
 _An example of what this looks like right now:_
@@ -10,7 +10,7 @@ _An example of what this looks like right now:_
 
 As you can see from the example above, there is only one quantity. This was set up this way to mirror how it worked in the former, Phoenix-ashes world.
 
-## Q: But isn't having one quantity confusing since we're asking members to make multiple submissions, especially for collection campaigns?
+### Q: But isn't having one quantity confusing since we're asking members to make multiple submissions, especially for collection campaigns?
 
 Yes, it is confusing! We had to mirror the way it formerly worked in Phoenix-ashes to get everything to work. We also needed to make sure we were in a place to be able to change what the member experiences when submitting their quantity (Phoenix-next work). 
 

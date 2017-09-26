@@ -32,9 +32,9 @@ _An example of what this could look like:_
 ### Q: Should I be using the term... reportback anymore?
 Starting January 2018, don't use the term "reportback" anymore! "Reportbacks" will now be referred to as "Actions." Here's some ways you could use it:
 
-_* "A user has completed 2 actions, Tweeting a Senator and submitting a Spotify Playlist"_
-_* "This campaign has 5 explicit actions a member can complete: call their mayor, send a photo of them making cards, register to vote, sign a petition, submit a photo of them voting."_
-_* "For this campaign, there were 50,000 signups who completed 100,000 actions. Everyone who signed up registered to vote and then shared the campaign on their social networks."_
+_ * "A user has completed 2 actions, Tweeting a Senator and submitting a Spotify Playlist"_
+_ * "This campaign has 5 explicit actions a member can complete: call their mayor, send a photo of them making cards, register to vote, sign a petition, submit a photo of them voting."_
+_ * "For this campaign, there were 50,000 signups who completed 100,000 actions. Everyone who signed up registered to vote and then shared the campaign on their social networks."_
 
 *"ACTIONS" THAT COUNT AS IMPACT DEFINED:* A complete (finished action, not half action), verified (campaign admin approves impact), AND trackable (to a member's profile) action.
 

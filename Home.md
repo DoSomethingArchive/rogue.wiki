@@ -29,6 +29,8 @@ Reviewed status of a post. Possible statuses:
 
 Events are logged when items are created, updated, get reactions, when signups get created, etc etc. Events track everything that happens throughout the system.
 
+Rogue timestamps are stored & returned in UTC time, which is 4 hours ahead of EST. (i.e., `created_at`,`updated_at)
+
 * **Tags**
 
 Posts can be "tagged" for better categorization in the system. Using tags we will be able to sort posts by tags like "good photo", "good for sponsor", etc. There is no defined set of tags at the moment. The tagging system built using [Laravel-Tagging](https://github.com/rtconner/laravel-tagging). 

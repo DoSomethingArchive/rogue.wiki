@@ -18,8 +18,8 @@ Now that Rogue and Phoenix-next are ready, we have the necessary foundation to m
 
 _An example of what this could look like:_
 
-*1st Submission: 45 quantity --> Quantity = 45
-*2nd Submission: 55 quantity --> New Quantity = 45 + 55 = 100
-*3rd Submission: 22 quantity --> New Quantity = 45 + 55 + 22 = 122
-*Total Quantity: 122
+* 1st Submission: 45 quantity --> Quantity = 45
+* 2nd Submission: 55 quantity --> New Quantity = 45 + 55 = 100
+* 3rd Submission: 22 quantity --> New Quantity = 45 + 55 + 22 = 122
+* Total Quantity: 122
 

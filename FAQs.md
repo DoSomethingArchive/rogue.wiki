@@ -1,3 +1,14 @@
+notes:
+
+*something about reportback/post terminology -- should it go into the whole reportback and reportback file stuff? probably
+* 
+
+### Does campaign activity still save in Phoenix-ashes?
+No; signups, submission activity (new term: posts, former term: reportbacks), kudos all live in Rogue now. You should never go to Phoenix-ashes for campaign activity.
+
+### Rogue is getting signups and submissions (posts) from all sources?
+Yes; Rogue gets signups and submission activity (new term: posts, former term: reportbacks) from all sources.
+
 ### Q: How does quantity work?
 Quantity lives on the signup - in other words, there is only one quantity for a member for their action. Rogue does not add anything together.
 
@@ -22,4 +33,3 @@ _An example of what this could look like:_
 * 2nd Submission: 55 quantity --> New Quantity = 45 + 55 = 100
 * 3rd Submission: 22 quantity --> New Quantity = 45 + 55 + 22 = 122
 * Total Quantity: 122
-

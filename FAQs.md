@@ -2,20 +2,24 @@
 Quantity lives on the signup - in other words, there is only one quantity for a member for their action. Rogue does not add anything together.
 
 _An example of what this looks like right now:_
-1st Submission: 45 quantity --> Quantity = 45
-2nd Submission: 55 quantity --> New Quantity = 55
-3rd Submission: 22 quantity --> New Quantity = 22
+
+* 1st Submission: 45 quantity --> Quantity = 45
+* 2nd Submission: 55 quantity --> New Quantity = 55
+* 3rd Submission: 22 quantity --> New Quantity = 22
+* Total Quantity: 22
 
 As you can see from the example above, there is only one quantity. This was set up this way to mirror how it worked in the former, Phoenix-ashes world.
 
 ## Q: But isn't having one quantity confusing since we're asking members to make multiple submissions, especially for collection campaigns?
-Yes, it is confusing! To get the system to work initially, we had to mirror the way it formerly worked in Phoenix-ashes. We also needed to make sure we were in a place to be able to change what the member experiences when submitting their quantity (Phoenix-next work). 
 
-Now that Rogue and Phoenix-next are ready, we have the necessary foundation to make changes to how quantity works that makes the most sense for the member and us. 
+Yes, it is confusing! We had to mirror the way it formerly worked in Phoenix-ashes to get everything to work. We also needed to make sure we were in a place to be able to change what the member experiences when submitting their quantity (Phoenix-next work). 
+
+Now that Rogue and Phoenix-next are ready, we have the necessary foundation to make changes to how quantity works that makes the most sense for the member and us. Team Bleed is ready and excited to make these changes to improve the user flow and to have more accurate data reporting.
 
 _An example of what this could look like:_
-1st Submission: 45 quantity --> Quantity = 45
-2nd Submission: 55 quantity --> New Quantity = 45 + 55 = 100
-3rd Submission: 22 quantity --> New Quantity = 45 + 55 + 22 = 122
-Total Quantity: 122
+
+*1st Submission: 45 quantity --> Quantity = 45
+*2nd Submission: 55 quantity --> New Quantity = 45 + 55 = 100
+*3rd Submission: 22 quantity --> New Quantity = 45 + 55 + 22 = 122
+*Total Quantity: 122
 

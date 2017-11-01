@@ -20,3 +20,5 @@ Here are some frequently used documents, but there are more in [this Google Driv
 [Rogue State of the Union](https://docs.google.com/presentation/d/1HZAWZzD8IG3iOVGPUxAcFHFB1355JbOlxkdTzV0MLs4/edit#slide=id.g2580aeafef_0_266)
 
 [Quantity on the Post - Meeting w/ Quasar](https://docs.google.com/document/d/1ZhwLH7LxzWfWuX5RMfFlLwJYdR2UOArBFXIePtL3tlQ/edit)
+
+[Rogue Monthly Emails](https://docs.google.com/a/dosomething.org/document/d/1dadAUq6b1WRD1VBR5XJpdvSXMQ-jFkfPZnedFL1Uyog/edit)

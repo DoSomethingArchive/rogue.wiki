@@ -9,6 +9,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Lonely Reportbacks - Pre-Gambit RBs w/o a Signup](https://docs.google.com/document/d/157aE2SPT_rElkEBEclONwP_1XUYT1qtjY5glv5S9lN4/edit)
 
+[Pre-Gambit Signups](https://docs.google.com/document/d/1RYCJOcxBIyHLRVfSWCSzS95yP9ZEcOakVRHJD1NHXjs/edit)
+
 # User Documentation
 [Rogue Admin 101](https://docs.google.com/document/d/1wpwwSWmYBIXwt5RKVCJkBZIMDXyZRza22527CW6eTdY/edit#)
 

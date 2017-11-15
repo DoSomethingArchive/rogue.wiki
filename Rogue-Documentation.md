@@ -16,6 +16,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Looker in the Era of Rogue](https://docs.google.com/a/dosomething.org/document/d/1Ryp8sKP2QIppovCcZ7e0dByBfk3ps6I3pOs8xSRKsUI/edit?usp=sharing)
 
+[Rogue Launch - Thor Test Cases](https://docs.google.com/spreadsheets/d/1Os1pFtuv5gT4C5UoVcbreMqGJ5i0-mS7e-xafmCOC1M/edit#gid=2123748242)
+
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
 

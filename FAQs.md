@@ -33,9 +33,11 @@ _An example of what this could look like:_
 
 Either one of three things is likely happening: 
 
-	1. A member updated their quantity to be the most recent amount added instead of the total, which results in a quantity much less than their total. See _How does quantity work?_ above for more. 
-	2. A member added a new post that has yet to be reviewed. The total as seen on each campaign specific dashboard in Looker only displays the total amount of approved impact. Once the most recent post is reviewed and accepted their total quantity will be included in the campaign impact number. 
-	3. A member added a new post that was rejected.  Since we track a single quantity across all posts,  when any individual post is rejected we lose that member’s quantity.  Once we begin tracking quantity per post and summing the quantity of each post to determine the member’s total impact, campaign leads will be able to reject and accept specific posts without it preventing us from including that member’s quantity in the total impact of the campaign. 
+1. A member updated their quantity to be the most recent amount added instead of the total, which results in a quantity much less than their total. See _How does quantity work?_ above for more. 
+
+2. A member added a new post that has yet to be reviewed. The total as seen on each campaign specific dashboard in Looker only displays the total amount of approved impact. Once the most recent post is reviewed and accepted their total quantity will be included in the campaign impact number. 
+
+3. A member added a new post that was rejected.  Since we track a single quantity across all posts,  when any individual post is rejected we lose that member’s quantity.  Once we begin tracking quantity per post and summing the quantity of each post to determine the member’s total impact, campaign leads will be able to reject and accept specific posts without it preventing us from including that member’s quantity in the total impact of the campaign. 
 
 ### I just approved a post in Rogue. Why isn’t the quantity reflected in Looker? 
 

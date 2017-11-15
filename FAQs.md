@@ -28,3 +28,15 @@ _An example of what this could look like:_
 * 2nd Submission: 55 quantity --> New Quantity = 45 + 55 = 100
 * 3rd Submission: 22 quantity --> New Quantity = 45 + 55 + 22 = 122
 * Total Quantity: 122
+
+### Total impact for my campaign was higher yesterday than it is right now… what’s happening? 
+
+Either one of three things is likely happening: 
+
+	1. A member updated their quantity to be the most recent amount added instead of the total, which results in a quantity much less than their total. See _How does quantity work?_ above for more. 
+	2. A member added a new post that has yet to be reviewed. The total as seen on each campaign specific dashboard in Looker only displays the total amount of approved impact. Once the most recent post is reviewed and accepted their total quantity will be included in the campaign impact number. 
+	3. A member added a new post that was rejected.  Since we track a single quantity across all posts,  when any individual post is rejected we lose that member’s quantity.  Once we begin tracking quantity per post and summing the quantity of each post to determine the member’s total impact, campaign leads will be able to reject and accept specific posts without it preventing us from including that member’s quantity in the total impact of the campaign. 
+
+### I just approved a post in Rogue. Why isn’t the quantity reflected in Looker? 
+
+Updates to posts are not immediately reflected in Looker. But don’t worry! We add updates to Quasar every hour. So if you approve a post you can expect to see the associated quantity reflected in the campaign’s total impact at most an hour after you approved the post. 

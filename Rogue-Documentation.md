@@ -18,7 +18,7 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Rogue Launch - Thor Test Cases](https://docs.google.com/spreadsheets/d/1Os1pFtuv5gT4C5UoVcbreMqGJ5i0-mS7e-xafmCOC1M/edit#gid=2123748242)
 
-[Endpoint Audit - Quantity on the Post](Does not need to be updated (work that we should clean up, but it is not a blocker for the quantity work). Will make a separate card for this work.)
+[Endpoint Audit - Quantity on the Post](https://docs.google.com/spreadsheets/d/1t01ne-qmhgX0qZX2_WnawG3SG8qdP7sPEj4hOVtOy6k/edit#gid=473257350)
 
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)

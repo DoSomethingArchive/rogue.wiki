@@ -18,6 +18,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Rogue Launch - Thor Test Cases](https://docs.google.com/spreadsheets/d/1Os1pFtuv5gT4C5UoVcbreMqGJ5i0-mS7e-xafmCOC1M/edit#gid=2123748242)
 
+[Endpoint Audit - Quantity on the Post](Does not need to be updated (work that we should clean up, but it is not a blocker for the quantity work). Will make a separate card for this work.)
+
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
 
@@ -26,3 +28,5 @@ Here are some frequently used documents, but there are more in [this Google Driv
 [Quantity on the Post - Meeting w/ Quasar](https://docs.google.com/document/d/1ZhwLH7LxzWfWuX5RMfFlLwJYdR2UOArBFXIePtL3tlQ/edit)
 
 [Rogue Monthly Emails](https://docs.google.com/a/dosomething.org/document/d/1dadAUq6b1WRD1VBR5XJpdvSXMQ-jFkfPZnedFL1Uyog/edit)
+
+[The Good, the Bad, the Ugly Meeting Agenda + Notes - Sprint Recap](https://docs.google.com/document/d/1nrUGrJOaIwNojcVEoCxWD5j86G-7T47xw7ZPcqKcHPg/edit#heading=h.r7t77g3jnbng)

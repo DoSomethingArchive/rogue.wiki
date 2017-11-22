@@ -31,4 +31,9 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Rogue Monthly Emails](https://docs.google.com/a/dosomething.org/document/d/1dadAUq6b1WRD1VBR5XJpdvSXMQ-jFkfPZnedFL1Uyog/edit)
 
+# Sprint Resources
+[Team Pivotal Board](https://www.pivotaltracker.com/n/projects/2019429)
+
+[Team Card Statuses](https://docs.google.com/drawings/d/1LWDiEP8SQz-XRlVtfL0P9hXFgYaZ2fXnjEKynf85a7M/edit)
+
 [The Good, the Bad, the Ugly Meeting Agenda + Notes - Sprint Recap](https://docs.google.com/document/d/1nrUGrJOaIwNojcVEoCxWD5j86G-7T47xw7ZPcqKcHPg/edit#heading=h.r7t77g3jnbng)

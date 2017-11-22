@@ -11,6 +11,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Pre-Gambit Signups](https://docs.google.com/document/d/1RYCJOcxBIyHLRVfSWCSzS95yP9ZEcOakVRHJD1NHXjs/edit)
 
+[Rogue Migration Status Visual](https://docs.google.com/drawings/d/1Ixe0P6pkjHkP9obSdf3m_CqBy3YfR4toqbyrvKfl4J8/edit)
+
 # User Documentation
 [Rogue Admin 101](https://docs.google.com/document/d/1wpwwSWmYBIXwt5RKVCJkBZIMDXyZRza22527CW6eTdY/edit#)
 

@@ -29,6 +29,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Quantity on the Post - Meeting w/ Quasar](https://docs.google.com/document/d/1ZhwLH7LxzWfWuX5RMfFlLwJYdR2UOArBFXIePtL3tlQ/edit)
 
+[Quantity on the Post - Team Decision](https://github.com/orgs/DoSomething/teams/team-bleed/discussions/1)
+
 [Heroku 101 Training w/ Joe](https://docs.google.com/document/d/1PyKlUG5BXE6OQ03HYZkPXPbUgk4fRcvh3i1_cBM1Gw0/edit)
 
 # Sprint Resources

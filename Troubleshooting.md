@@ -30,3 +30,54 @@ Search the name of the rule (try `no-nested-ternary`) into the search box on [es
 
 ### Why did we pick these rules?
 [Airbnb's JavaScript Style Guide](https://github.com/airbnb/javascript) sometimes provides some good context for reasons behind linting rules!
+
+# Authenticating with Northstar to make API calls v3+
+More information about Northstar authentication [here.](https://github.com/DoSomething/northstar/blob/dev/documentation/authentication.md)
+
+### Setup 
+1. In Postman, click on the "Authorization" section. 
+2. Choose "OAuth 2.0" from the "TYPE" dropdown menu.
+3. Click on the "Get New Access Token" button.
+4. For your local setup, fill out the form as follows: 
+  - Token Name: Northstar QA 
+  - Callback URL: http://127.0.0.1:8000/login
+  - Auth URL: https://northstar-qa.dosomething.org/authorize
+  - Access Token URL: https://northstar-qa.dosomething.org/v2/auth/token
+  - Client ID: dev-oauth
+  - Client Secret - find this in [Aurora!](aurora-qa.dosomething.org/clients/dev-oauth)
+  - Scope: user role:staff role:admin
+  - State: whatever you want here 
+5. Click on "Request Token." This will send you to a popup to log into your account. 
+6. If the token isn't populated, click the "Available Tokens" dropdown menu and pick "Northstar QA".
+7. Now you're authorized to make requests! 
+
+### Troubleshooting
+#### Help! I'm getting an "Error while decoding to JSON" error! 
+```
+{
+    "error": {
+        "code": 403,
+        "message": "Error while decoding to JSON"
+    },
+    "debug": {
+        "file": "/home/vagrant/DoSomething.org/rogue/vendor/dosomething/gateway/src/Server/Token.php",
+        "line": 182
+    }
+}
+```
+If you see this error, it's most likely because your token expired (tokens are only valid for an hour). No worries - just request a new one and you should be good to go! 
+
+#### Help! I'm getting a "file_get_contents(/home/vagrant/Sites/rogue/storage/keys/public.key): failed to open stream: No such file or directory" error! 
+```
+{
+    "error": {
+        "code": 500,
+        "message": "file_get_contents(/home/vagrant/Sites/rogue/storage/keys/public.key): failed to open stream: No such file or directory"
+    },
+    "debug": {
+        "file": "/home/vagrant/Sites/rogue/vendor/dosomething/gateway/src/Server/Token.php",
+        "line": 166
+    }
+}
+```
+This just means you don't have a public key to verify tokens with. Run `php artisan gateway:key` and then try again! 

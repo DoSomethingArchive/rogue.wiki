@@ -25,3 +25,8 @@ It lives right [here](https://github.com/DoSomething/eslint-config)!
 ### Do we have a JavaScript Style Guide?
 [Sure do](https://github.com/DoSomething/code-style/tree/master/javascript)!
 
+### How do I know what these linting rules are?
+Search the name of the rule (try `no-nested-ternary`) into the search box on [eslint.org](https://eslint.org/) to read more. 
+
+### Why did we pick these rules?
+[Airbnb's JavaScript Style Guide](https://github.com/airbnb/javascript) sometimes provides some good context for reasons behind linting rules!

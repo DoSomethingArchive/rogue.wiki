@@ -6,9 +6,8 @@ Rogue is DoSomething.org’s user activity service. This is as an admin applicat
 
 Please refer to the [Rogue Documentation](https://github.com/DoSomething/rogue/wiki/Rogue-Documentation) section of this wiki for any relevant documents. You can also follow along on any of our team discussions [here](https://github.com/orgs/DoSomething/teams/team-bleed).
 
+#### Terminology 
 Last Updated: 7/24/17
-
-#### Terminology
 
 * **Signup**
 

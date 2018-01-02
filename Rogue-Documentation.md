@@ -22,6 +22,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Rogue Launch - Thor Test Cases](https://docs.google.com/spreadsheets/d/1Os1pFtuv5gT4C5UoVcbreMqGJ5i0-mS7e-xafmCOC1M/edit#gid=2123748242)
 
+[Rogue Test Cases Master Copy](https://docs.google.com/spreadsheets/d/1Rv-_X1xotUg9vEwv5IEn8CCnWLWsVZ0ABroiNYTpt0g/edit#gid=501084308)
+
 [Endpoint Audit - Quantity on the Post](https://docs.google.com/spreadsheets/d/1t01ne-qmhgX0qZX2_WnawG3SG8qdP7sPEj4hOVtOy6k/edit#gid=473257350)
 
 # Meeting Notes

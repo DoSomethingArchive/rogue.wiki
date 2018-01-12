@@ -15,6 +15,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Quantity on the Post](https://docs.google.com/document/d/1bUJgsmnX8EjeLI52JeQNdkwMoWq5uCVlAdv2H4UikYY/edit)
 
+[Change sms-mobilecommons to sms as source in signups and posts tables](https://docs.google.com/document/d/1zDqOgnYbe1YdjIVEB9twUbYvoVSowIAnxMB-vkxjluM/edit)
+
 # User Documentation
 [Rogue Admin 101](https://docs.google.com/document/d/1wpwwSWmYBIXwt5RKVCJkBZIMDXyZRza22527CW6eTdY/edit#)
 

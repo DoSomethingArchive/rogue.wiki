@@ -28,6 +28,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Endpoint Audit - Quantity on the Post](https://docs.google.com/spreadsheets/d/1t01ne-qmhgX0qZX2_WnawG3SG8qdP7sPEj4hOVtOy6k/edit#gid=473257350)
 
+[Gambit/Rogue Relationship](https://github.com/DoSomething/gambit-campaigns/wiki/Rogue)
+
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
 

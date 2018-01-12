@@ -30,6 +30,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Gambit/Rogue Relationship](https://github.com/DoSomething/gambit-campaigns/wiki/Rogue)
 
+[Gambit/Rogue User Flow](https://www.lucidchart.com/documents/edit/ba193631-9782-45b1-a2d6-c0d0758f01a3#)
+
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
 

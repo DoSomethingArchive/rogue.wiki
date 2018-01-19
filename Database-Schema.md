@@ -13,9 +13,9 @@
 The events table will hold an internal log of all user activity on a campaign. Every atomic event gets logged in this table. Events get created by when and "eventable" model (a model that we track events for) gets saved. 
 
 
-| id           | eventable_id            | eventable_type | content
-|--------------|-------------------------|----------------|-----------------|
-| primary key  | The id of the thing that made the event | The type of thing that made the event| A json object describing the content that was inserted into the table.| 
+| id           | eventable_id            | eventable_type | content         | user
+|--------------|-------------------------|----------------|-----------------|-----------------|
+| primary key  | The id of the thing that made the event | The type of thing that made the event| A json object describing the content that was inserted into the table.| Northstar ID of the user who did the action.
 
 #### Data Model
 * Fillable fields - all fields except date fields

@@ -2,7 +2,7 @@
 
 ### Overview
 
-Rogue is DoSomething.org’s user activity service. This is as an admin application that allows admin users to review, manage, and organize user activity. It also provides an API for user activity in the collected in the system. More details about our team can be found [here](https://docs.google.com/document/d/1FzK2rlX_WtHDxGCoM256qxly6w3dewBicb2KbntNhM4/edit#).
+Rogue is DoSomething.org’s user activity service. It is as an admin application that allows the DoSomething.org staff to review, manage, and organize user activity that is tied to impact. It also provides an API for user activity as collected in the system. More details about our team can be found [here](https://docs.google.com/document/d/1FzK2rlX_WtHDxGCoM256qxly6w3dewBicb2KbntNhM4/edit#).
 
 Please refer to the [Rogue Documentation](https://github.com/DoSomething/rogue/wiki/Rogue-Documentation) section of this wiki for any relevant documents. You can also follow along on any of our team discussions [here](https://github.com/orgs/DoSomething/teams/team-bleed).
 

@@ -27,9 +27,9 @@ The events table will hold an internal log of all user activity on a campaign. E
 
 The signups table is the top-level container for all user activity. It holds a users signup record and that relates to all the posts under it.
 
-| id | northstar_id | campaign_id | campaign_run_id | quantity | quantity_pending | why_participated | source | details |created_at | updated_at |
-|------|------|------|-------|-------|-------|-------|-------|-------|-------|
-| primary key  | The user's northstar id | the campaign node id | The campaign run node id | Overall approved quantity the user submits. | An unapproved quantity value. | Users submission for why they participated | The signup source | Extra details about the signup, like opt-ins or broadcast ID. | Timestamp  | Timestamp  |
+| id | northstar_id | campaign_id | campaign_run_id | quantity | quantity_pending | why_participated | source | details | created_at | updated_at |
+|------|------|------|-------|-------|-------|-------|-------|-------|-------|-------|
+| primary key  | The user's Northstar id | the campaign node id | The campaign run node id | Overall approved quantity the user submits. | An unapproved quantity value. | Users submission for why they participated | The signup source | Extra details about the signup, like opt-ins or broadcast ID. | Timestamp  | Timestamp  |
 
 #### Data Model
 * Fillable fields - all fields except date fields
@@ -42,9 +42,9 @@ The signups table is the top-level container for all user activity. It holds a u
 
 The posts table holds all the posts under a signup. 
 
-| id | signup_id | northstar_id | url | caption | status | source | remote_addr | created_at | updated_at |
-| -- | --------- | ------------ | --- | ------- | ------ | ------ | ----------- | ---------- | ---------- |
-| Primary Key | The signup id that this post belongs to | The northstar id of the user who owns the post | A url to the content (i.e file url for photos) | The content caption | The review status | The submission source | The Remote address of the submission | Timestamp | Timestamp |
+| id | signup_id | campaign_id | northstar_id | type | action_bucket | url | caption | status | source | remote_addr | details | created_at | updated_at |
+| -- | --------- | --------- | ------------ | -----| ---- | --- | ------- | ------ | ------ | ----------- | ----- | ---------- | ---------- |
+| Primary Key | The signup id that this post belongs to | The campaign node ID/Contenful Mongo ID for this post. | The northstar id of the user who owns the post | Describes the type of post submitted e.g. photo, call, voter-reg | Describes the bucket the action is tied to. A campaign could ask for multiple types of actions throughout the life of the campaign. | A url to the content (i.e file url for photos) | The content caption | The review status | The submission source | The Remote address of the submission | A JSON field to store extra details about a post. | Timestamp | Timestamp |
 
 #### Data Model
 * Fillable fields - all fields
@@ -52,8 +52,10 @@ The posts table holds all the posts under a signup.
   - `events()` - A post has many events.
   - `signup()` - a post belongs to one signup. 
   - `review()` - A post has one review.
+  - `reactions()` - A post has many reactions.
 
-### <a name="reactions"></a>Reactions/Kudos
+
+### <a name="reactions"></a>Reactions
 
 The reactions table holds all the reactions a post has.
 

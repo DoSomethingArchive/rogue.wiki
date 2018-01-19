@@ -1,6 +1,8 @@
 Here are some frequently used documents, but there are more in [this Google Drive folder!](https://drive.google.com/drive/u/0/folders/1VS5aqoOeWctp_B1qP9dwpcoPooo38-UN)
 
 # Scripts
+[Script Documentation Template](https://docs.google.com/document/d/1RVYUSDhj41cmcbRbIXbbN_hP0MA2o37dUKh7MC3ZYiw/edit)
+
 [Big Bulk Migration](https://docs.google.com/document/d/18JNX8zCKf5BnD468MjrFs11uV-eF9nIlXCtEl6FXMWs/edit)
 
 [Rogue Keeper Upper](https://docs.google.com/document/d/1yIVlVgJrjiSwg-qSp5tzfvxHm51GmJpMhFMt-nOCIdI/edit)

@@ -17,14 +17,14 @@ A sign-up is the container for all user activity on a campaign.
 
 Atomic pieces of content that a user could submit throughout their engagement with the campaign. A signup owns multiple posts. 
 
-Post can be categorized so that we can tie user submissions/actions to different CTAs on the same campaign. To do this, post have a `type`, `action_bucket` and `details` column.
+To help us support campaigns with multiple actions, a post can be categorized so that we can tie user submissions/actions to different CTAs on the same campaign. To do this, post have a `type`, `action_bucket` and `details` column.
 
 **Categorization Fields**
 * `type`: Describes the type of post submitted e.g. photo, call, voter-reg.
 * `action_bucket`: Describes the CTA the action is tied to. A campaign could ask for multiple types of actions throughout the life of the campaign. For example, one month we might ask for a photo and the next month we might ask you to call a senator.
 * `details`: This is a JSON field that will hold extra details about a post submission. In the case of voter registration or calls, we might receive a JSON object that holds more details about the registration or call that can be stored in this field. 
 
-[Check out this discussion](https://github.com/orgs/DoSomething/teams/team-bleed/discussions/12) for more history and context on our decisions around action categorization
+[Check out this discussion](https://github.com/orgs/DoSomething/teams/team-bleed/discussions/12) for more context on action categorization.
 
 * **Status**
 

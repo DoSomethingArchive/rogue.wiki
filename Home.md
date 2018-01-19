@@ -7,11 +7,11 @@ Rogue is DoSomething.org’s user activity service. It is as an admin applicatio
 Please refer to the [Rogue Documentation](https://github.com/DoSomething/rogue/wiki/Rogue-Documentation) section of this wiki for any relevant documents. You can also follow along on any of our team discussions [here](https://github.com/orgs/DoSomething/teams/team-bleed).
 
 #### Terminology 
-Last Updated: 7/24/17
+Last Updated: 1/19/18
 
 * **Signup**
 
-A sign-up is the container for all user activity on a campaign. Thus, `quantity` and `why_participated` live on the signup. 
+A sign-up is the container for all user activity on a campaign.
 
 * **Posts**
 
@@ -32,11 +32,11 @@ Rogue timestamps are stored & returned in UTC time, which is 4 hours ahead of ES
 
 * **Tags**
 
-Posts can be "tagged" for better categorization in the system. Using tags we will be able to sort posts by tags like "good photo", "good for sponsor", etc. There is no defined set of tags at the moment. The tagging system built using [Laravel-Tagging](https://github.com/rtconner/laravel-tagging). 
+Posts can be "tagged" for better categorization in the system. By using tags we can sort and find posts easily. 
 
-#### Phoenix Terminology -> Rogue Terms
+#### Phoenix-Ashes Terminology -> Rogue Terms
 
-* Reportbacks - We can determine if a user has reported back or not by seeing if they have at least one post under their signup. Posts more directly correlate with what `reportback_items` were in Phoenix-ashes. So, the first post proves they reportedback, subsequent posts are just more reportback items. 
+* "Reportbacks" - We can determine if a user has reported back or not by seeing if they have at least one post under their signup. Posts more directly correlate with what `reportback_items` were in Phoenix-ashes. So, the first post proves they reportedback, subsequent posts are just more reportback items. 
 
 #### Stack 
 

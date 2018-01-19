@@ -27,9 +27,9 @@ The events table will hold an internal log of all user activity on a campaign. E
 
 The signups table is the top-level container for all user activity. It holds a users signup record and that relates to all the posts under it.
 
-| id | northstar_id | campaign_id | campaign_run_id | quantity | quantity_pending | why_participated | source | created_at | updated_at |
+| id | northstar_id | campaign_id | campaign_run_id | quantity | quantity_pending | why_participated | source | details |created_at | updated_at |
 |------|------|------|-------|-------|-------|-------|-------|-------|-------|
-| primary key  | The user's northstar id | the campaign node id | The campaign run node id | Overall approved quantity the user submits. | An unapproved quantity value. | Users submission for why they participated | The signup source | Timestamp  | Timestamp  |
+| primary key  | The user's northstar id | the campaign node id | The campaign run node id | Overall approved quantity the user submits. | An unapproved quantity value. | Users submission for why they participated | The signup source | Extra details about the signup, like opt-ins or broadcast ID. | Timestamp  | Timestamp  |
 
 #### Data Model
 * Fillable fields - all fields except date fields

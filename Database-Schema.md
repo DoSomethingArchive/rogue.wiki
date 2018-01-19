@@ -94,8 +94,15 @@ Holds review log, comments left by admins
 
 ### <a name="tags"></a>Tags
 
-The tagging system uses the [Laravel-Tagging](https://github.com/rtconner/laravel-tagging) package. This package adds three tables `tagging_tag_groups`, `tagging_tagged`, and `tagging_tags`.
+| id | tag_name | tag_slug | created_at | updated_at |
+|----|----------|----------|------------|------------|
+| Primary Key | Human readable name of the tag  | A machine name for the tag | Timestamp | Timestamp | 
 
-Using this package we set up a polymorphic relationship between Posts (a post is 'taggable') and Tags.  
+#### Post Tag
 
-Please refer to the [documentation](https://github.com/rtconner/laravel-tagging/tree/laravel-5) for more detail on this package, the tables it creates, and the functionality it provides. 
+Pivot table to hold relationships between posts and tags. 
+
+| post_id | tag_id | created_at | updated_at |
+|---------|--------|------------|------------|
+| ID of tagged post | ID of tag used  | Timestamp | Timestamp | 
+

@@ -34,6 +34,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Gambit/Rogue User Flow](https://www.lucidchart.com/documents/edit/ba193631-9782-45b1-a2d6-c0d0758f01a3#)
 
+[Rogue Monitoring](https://docs.google.com/document/d/1wO6OQbOv0z91F_oBsrrILZct3wuYGJ_lbRjaOi_WMks/edit?usp=sharing)
+
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
 

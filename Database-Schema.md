@@ -42,9 +42,9 @@ The signups table is the top-level container for all user activity. It holds a u
 
 The posts table holds all the posts under a signup. 
 
-| id | signup_id | campaign_id | northstar_id | type | action_bucket | url | caption | status | source | remote_addr | details | created_at | updated_at |
+| id | signup_id | campaign_id | northstar_id | type | action | url | caption | status | source | remote_addr | details | created_at | updated_at |
 | -- | --------- | --------- | ------------ | -----| ---- | --- | ------- | ------ | ------ | ----------- | ----- | ---------- | ---------- |
-| Primary Key | The signup id that this post belongs to | The campaign node ID/Contenful Mongo ID for this post. | The northstar id of the user who owns the post | Describes the type of post submitted e.g. photo, call, voter-reg | Describes the bucket the action is tied to. A campaign could ask for multiple types of actions throughout the life of the campaign. | A url to the content (i.e file url for photos) | The content caption | The review status | The submission source | The Remote address of the submission | A JSON field to store extra details about a post. | Timestamp | Timestamp |
+| Primary Key | The signup id that this post belongs to | The campaign node ID/Contenful Mongo ID for this post. | The northstar id of the user who owns the post | Describes the type of post submitted e.g. photo, call, voter-reg | A descriptive id of the action a post is tied to. A campaign could ask for multiple types of actions throughout the life of the campaign. | A url to the content (i.e file url for photos) | The content caption | The review status | The submission source | The Remote address of the submission | A JSON field to store extra details about a post. | Timestamp | Timestamp |
 
 #### Data Model
 * Fillable fields - all fields

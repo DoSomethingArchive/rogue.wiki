@@ -81,3 +81,8 @@ If you see this error, it's most likely because your token expired (tokens are o
 }
 ```
 This just means you don't have a public key to verify tokens with. Run `php artisan gateway:key` and then try again! 
+
+#### Help! I'm getting a `Access token is invalid or expired.` error but I _just_ requested a new token. 
+A few things to try:
+- In your Vagrant box, type `date` to see if your time is off. If so, run `vagrant halt` and `vagrant up` again to reset the time. 
+- If that doesn't work, copy-paste the token into jwt.io and check it's got the right issuer and expiration

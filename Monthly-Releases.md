@@ -1,0 +1,98 @@
+# Overview
+In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates that Team Bleed has worked on (including other apps, like Longshot and Gladiator!). 
+
+## January 2017
+* Gateway PR OAuth error code fix that was causing issues between Rogue and Blink
+* Ran script to change all sources that are `sms-mobilecommons` to `sms` in the signups and posts tables
+* Updated Rogue to remove transaction ID incrementing logic (now lives in Gateway!)
+* Added columns to the `posts` table for multiple action work 
+* Purges images from the Fastly cache based on a cache key.
+* Images are purged from cache when a post gets deleted or when it gets rotated.
+* Added more unit tests to make sure we aren’t breaking Gambit when we deploy:
+  * `/activity?filter[northstar_id]=123&filter[campaign_run_id]=456` test
+  * test for submitting multiple posts to `/v2/posts`
+  * test for submitting multiple posts to `/v3/posts`
+* Ran script to move quantity from signups to posts in production
+* Ran script to import images 
+* Updates `POST /v3/posts` endpoint to allow you to submit a post without a quantity param or null as the quantity (both will be null in the database) 
+* Adds columns to the posts table to store `type`, `action_bucket`, and `details`
+* All v3 endpoints are updated with OAuth! 
+  * `/reactions` now use OAuth so you don’t have to include `northstar_id` in request 
+  * Updating a signup now uses OAuth
+  * You can now use `?include=posts` query param on `GET /v3/signups`
+  * When using `?include=posts` on `GET /v3/signups` and `GET /v3/signups/:signup_id`, authorization logic is as follows:
+    * If the `?include=posts` query param is used, only show posts that are accepted for anonymous users.
+    * If the user is an admin, they can see all posts!
+    * If the signup belongs to the user, they can also see all posts (accepted, rejecting, pending).
+* Work around how we get the Turbovote CSV into Rogue and allowing admins to do this! 
+* Added Runscope tests for: 
+  * `POST /v3/signups`
+  * `GET /v3/signups/:signup_id`
+  * `PATCH /v3/signups/:signup:id`
+  * `GET /v3/signups`
+  * `GET /v3/posts`
+* Added /`v3/reviews` and `/v3/posts/:post_id/tag` endpoints 
+* Data push work from Rogue to Quasar 
+* **Longshot**: created a whole bunch of model factories for lots of different scenarios (partially completed applications, fully completed applications, etc) and wrote an artisan command to generate test data. You can specify the exact type of data that you want and how much of it you want, or choose to create everything. For example, you can say “make me 3000 applications where the applicant has requested recommendations, but the recommenders have not filled them out yet” by running “php artisan 3000 submitted-app-recs”
+
+## December 2017
+* API endpoint updates 
+  * We’ve started making updates to current API endpoints to move quantity from the signup to post objects. You can view more details and our progress [here](https://docs.google.com/spreadsheets/d/1t01ne-qmhgX0qZX2_WnawG3SG8qdP7sPEj4hOVtOy6k/edit#gid=2106872652)!
+  * Updated v3 endpoints to use OAuth 2 instead of sending `northstar_id` in the request.
+  * Updating all endpoints to account for quantity (v2 endpoints to store quantity on both signup and post and v3 endpoints to only store on the post)
+* User flows and roadmap for voter registration. 
+* Switched all of our environments to Heroku!
+* Script to move quantity to posts run on Thor and data reviewed w/ James (will coordinate w/ other teams and run on Production when we return)
+* Script to remove duplicate posts when we hit a Blink validation error and Blink re-tried to send. This has been run on Production.
+* We now send `null` to Blink instead of `default` for posts that don’t have images or that have broken images. We also have started work on a script to store null instead of default in the database as well.
+* Started creating more monitoring in Runscope for v3 endpoints.
+
+## November 2017 
+* Database updates
+  * Missing signups script to put pre-Gambit signups into Rogue
+  * Add quantity column to posts table 
+  * Script to move quantity from signup to post 
+* RESTful api endpoints 
+  * POST /post/:post_id/reactions
+  * GET /post/:post_id/reactions
+* API endpoint updates 
+  * We’ve started making updates to current API endpoints to move quantity from the signup to post objects. You can view more details and our progress here!
+* Bugs
+  * Stopped updating signup source when a new post is added
+* JS linting and clean up
+* Upgrade to Laravel 5.5! 
+* Updating Wercker box w/ new dependencies
+* Better docs and dev UX for NS tokens/Gateway
+* Updated node & chromedriver in wercker box 
+* Testing 
+  * WithReviewing Jest test
+  * User Search Flow Dusk test
+  * Filtering Flow Dusk test
+
+## October 2017
+* New Relic Alerts & Pagination clean up
+  * Quasar imports were causing many alerts. Improvements made to Rogue to quiet down New Relic Alerts  
+  * Updated pagination to simple pagination on the activity endpoint (not the total aggregate number that's been causing performance issues) 
+* Sending Signups directly to Rogue from P-N  
+  * PN sending signups directly to rogue with an option to opt-out of affiliate messaging. 
+* Jest test for Post
+* RESTful endpoints progress
+  * All v3 endpoints for /signups and /posts are created
+    * GET /api/v3/signups
+    * GET /api/v3/signups/:signup_id
+    * DELETE /api/v3/signups/:signup_id
+    * PATCH /api/v3/signups/:signup_id
+    * GET /api/v3/posts
+    * GET /api/v3/posts/:post_id
+    * PATCH /api/v3/posts/:post_id
+    * DELETE /api/v3/posts/:post_id
+* Signupless reportback script 
+  * Pulls in Pre-Gambit reportbacks that are living in Phoenix-Ashes. We missed these the first time around because they do not have signups. When we pull them into Rogue, we also make a signup for them so they will not be sad and lonely anymore.
+* Missing signups script
+  * These are Pre-Gambit signups that never made it to Phoenix-Ashes at all! We are going to pull them in to Rogue via a csv from James. We will be checking to see if the signup already exists to avoid creating any duplicates or mucking up the data.
+* Event logic is updated
+  * Now, when a post is updated, only a post event is created, not an additional signup event. Note: we'll refactor this more too though to use Laravel's event system.  
+
+
+## September 2017
+* Blink and Customer.io Integration - Blink and Customer.io are now notified when a user signs up for a campaign and when a user reports back. 

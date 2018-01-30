@@ -40,7 +40,7 @@ More information about Northstar authentication [here.](https://github.com/DoSom
 3. Click on the "Get New Access Token" button.
 4. For your local setup, fill out the form as follows: 
   - Token Name: Northstar QA 
-  - Callback URL: http://127.0.0.1:8000/login
+  - Callback URL: http://localhost:3000/auth/callback
   - Auth URL: https://northstar-qa.dosomething.org/authorize
   - Access Token URL: https://northstar-qa.dosomething.org/v2/auth/token
   - Client ID: dev-oauth

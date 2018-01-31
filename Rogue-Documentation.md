@@ -36,6 +36,7 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Rogue Monitoring](https://docs.google.com/document/d/1wO6OQbOv0z91F_oBsrrILZct3wuYGJ_lbRjaOi_WMks/edit?usp=sharing)
 
+[Rogue Dependents & Dependencies](https://docs.google.com/document/d/1-H-7pn2o6q6P6EO1xkjGMujvGb6JzzuRY24n4ITKfXQ/edit)
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
 

@@ -32,7 +32,6 @@ In interest of transparency and making our team's work more accessible and diges
   * `GET /v3/signups`
   * `GET /v3/posts`
 * Added /`v3/reviews` and `/v3/posts/:post_id/tag` endpoints 
-* Data push work from Rogue to Quasar 
 * **Longshot**: created a whole bunch of model factories for lots of different scenarios (partially completed applications, fully completed applications, etc) and wrote an artisan command to generate test data. You can specify the exact type of data that you want and how much of it you want, or choose to create everything. For example, you can say “make me 3000 applications where the applicant has requested recommendations, but the recommenders have not filled them out yet” by running “php artisan 3000 submitted-app-recs”
 
 ## December 2017

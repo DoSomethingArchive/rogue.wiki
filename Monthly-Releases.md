@@ -1,7 +1,7 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates that Team Bleed has worked on (including other apps, like Longshot and Gladiator!). 
 
-## January 2017
+## January 2018
 * Gateway PR OAuth error code fix that was causing issues between Rogue and Blink
 * Ran script to change all sources that are `sms-mobilecommons` to `sms` in the signups and posts tables
 * Updated Rogue to remove transaction ID incrementing logic (now lives in Gateway!)

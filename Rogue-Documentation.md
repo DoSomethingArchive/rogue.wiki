@@ -1,6 +1,6 @@
 Here are some frequently used documents, but there are more in [this Google Drive folder!](https://drive.google.com/drive/u/0/folders/1VS5aqoOeWctp_B1qP9dwpcoPooo38-UN)
 
-[https://docs.google.com/document/d/1FzK2rlX_WtHDxGCoM256qxly6w3dewBicb2KbntNhM4/edit?pli=1#](Team Vision)
+[Team Vision](https://docs.google.com/document/d/1FzK2rlX_WtHDxGCoM256qxly6w3dewBicb2KbntNhM4/edit?pli=1#)
 
 # Scripts
 [Script Documentation Template](https://docs.google.com/document/d/1RVYUSDhj41cmcbRbIXbbN_hP0MA2o37dUKh7MC3ZYiw/edit)

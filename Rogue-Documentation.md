@@ -1,5 +1,7 @@
 Here are some frequently used documents, but there are more in [this Google Drive folder!](https://drive.google.com/drive/u/0/folders/1VS5aqoOeWctp_B1qP9dwpcoPooo38-UN)
 
+[https://docs.google.com/document/d/1FzK2rlX_WtHDxGCoM256qxly6w3dewBicb2KbntNhM4/edit?pli=1#](Team Vision)
+
 # Scripts
 [Script Documentation Template](https://docs.google.com/document/d/1RVYUSDhj41cmcbRbIXbbN_hP0MA2o37dUKh7MC3ZYiw/edit)
 
@@ -47,6 +49,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 [Quantity on the Post - Team Decision](https://github.com/orgs/DoSomething/teams/team-bleed/discussions/1)
 
 [Heroku 101 Training w/ Joe](https://docs.google.com/document/d/1PyKlUG5BXE6OQ03HYZkPXPbUgk4fRcvh3i1_cBM1Gw0/edit)
+
+[Multiple Actions Terminology](https://docs.google.com/document/d/1waJQbt3E3j9_iC0JtIws6MJCMOsauZibMdWiq0c0RuI/edit#)
 
 # Sprint Resources
 [Team Pivotal Board](https://www.pivotaltracker.com/n/projects/2019429)

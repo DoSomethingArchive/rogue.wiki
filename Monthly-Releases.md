@@ -1,6 +1,22 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates that Team Bleed has worked on (including other apps, like Longshot and Gladiator!). 
 
+## February 2018
+* Messaging and Data 
+  * Data is now pushed from Rogue to Quasar when an event happens in Rogue instead of regular ingestions which required Quasar to scrape data from Rogue via API
+  * Quantity script has run to move quantity to live on post instead of signup
+* Endpoints and user permissions
+  * Improvements to data access by user type
+    * Only admins and owners of signups will see `why_participated` and `source` from the Signup Transformer in v3 endpoints 
+    *Only admins and owners of posts will see `tags`, `source`, and `remote_addr` from the Post Transformer in v3 endpoints  
+  * Updated v3 endpoints to support new action columns when creating a post (type, action, and details)
+* Database 
+  * Added `source_details` to posts table and hardcodes campaign ID and run ID fallsbacks if it not provided in the referral code
+* Feature enhancements, performance updates & security
+  * Reportback Controller performance updates
+  * Updates to Rogue to keep things secure after an accidentally leaked “password”
+Enhancements to how we import voter registration into Rogue 
+
 ## January 2018
 * Gateway PR OAuth error code fix that was causing issues between Rogue and Blink
 * Ran script to change all sources that are `sms-mobilecommons` to `sms` in the signups and posts tables

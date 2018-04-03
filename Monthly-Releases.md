@@ -1,6 +1,19 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Rogue app. 
 
+## March 2018 
+* Glide is shipped!
+  * Unblocks the web team from editing images on the fly or adding member features to add filters or frames to their photos.
+* Adds image throttling to prevent malicious behavior.
+* "caption" changed to "text" on a post in the database since we’re not in the world of diverse action types.
+* Script to review all posts under one signup.
+* Work to return accepted quantity for Domino leaderboard, not total quantity (including pending and rejected)
+* v2 endpoints now supports `type` and `actions` on a post. 
+* The `activity` scope is required for any of the v3 endpoints in Rogue. The `write` scope is required for any create, update, delete v3 endpoints. 
+* Re-structing and renaming of files in Rogue:
+  * Now all v3 Controllers, Services (Managers), Repositories, Requests, Transformers, and Tests are at root level of directories. V2 and web files are moved under Legacy->Two or Legacy->Web
+  * An additional Managers folder was created to hold formerly PostService and SignupService, now re-named to PostManager and SignupManager respectively. This was to differentiate between internal classes that dealt with business logic (now named Manager classes) and third-party services, like AWS.
+
 ## February 2018
 * Messaging and Data 
   * Data is now pushed from Rogue to Quasar when an event happens in Rogue instead of regular ingestions which required Quasar to scrape data from Rogue via API

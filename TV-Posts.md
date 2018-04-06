@@ -74,7 +74,7 @@ $reportbackStatus = 'F';
 }
 ```
  
-## How this Impacts Other Teams
+## How this Might Impact Other Teams
 **Team Storm**
 * Will need to be able to accept JSON with derived reportback value
 * Looks will need to be updated
@@ -86,7 +86,7 @@ $reportbackStatus = 'F';
 **Team O'Doyle**
 * To know if a user is registered or not, updates will need to be made (Phoenix-next) to accept new statuses (e.g., `register-form`)
 * To know if a user has reported back, updates will need to be made (Phoenix-next) to accept the derived value
- 
+
 **Team Bleed**
 * Build out this logic in the importer app
 * Update validation on post status column to accept more statuses

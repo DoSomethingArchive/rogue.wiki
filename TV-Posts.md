@@ -58,11 +58,11 @@ We’ve established this hierarchy because each time a user interacts with the T
  
 * User A completes the TurboVote form —> `register-form` status
 * User A, for whatever reason, starts the TurboVote form again and drops off --> `uncertain` status
- 
+
 In this case, we would want to count the form completion (`register-form`). It’s important to note that the hierarchy is for internal reporting and doesn’t prevent the user from interacting with the TurboVote form if they want to do so.
- 
+
 **Based on the above 5 statutes, some should be counted as a RB and some should not.** This determination was made by the executive team and allows us to report internally progress towards the organization's reportback goal.
- 
+
 Rogue will NOT store this information, but will return a derived value in the JSON response when the voter registration post is created that holds this information. The logic to determine this is as follows: 
  
 ```php

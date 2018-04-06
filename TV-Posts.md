@@ -56,8 +56,8 @@ break;
  
 We’ve established this hierarchy because each time a user interacts with the TurboVote form a new row is created in the CSV. In the above screenshot, the highlighted pink cells is an example of the same user interacting with the form more than once. The hierarchy is the simplest approach to dealing with varying statuses, but we anticipate some edge cases that we may need to deal with as they come up. Here’s one example:
  
-- User A completes the TurboVote form —> `register-form` status
-- User A, for whatever reason, starts the TurboVote form again and drops off --> `uncertain` status
+* User A completes the TurboVote form —> `register-form` status
+* User A, for whatever reason, starts the TurboVote form again and drops off --> `uncertain` status
  
 In this case, we would want to count the form completion (`register-form`). It’s important to note that the hierarchy is for internal reporting and doesn’t prevent the user from interacting with the TurboVote form if they want to do so.
  

@@ -21,6 +21,8 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Change sms-mobilecommons to sms as source in signups and posts tables](https://docs.google.com/document/d/1zDqOgnYbe1YdjIVEB9twUbYvoVSowIAnxMB-vkxjluM/edit)
 
+[Rogue --> Quasar Re-send](https://docs.google.com/document/d/1-N135h-nRF6i10ReXdCl-bUJOaN6hespbNWQ4aBcges/edit) 
+
 # User Documentation
 [Rogue Admin 101](https://docs.google.com/document/d/1wpwwSWmYBIXwt5RKVCJkBZIMDXyZRza22527CW6eTdY/edit#)
 

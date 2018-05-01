@@ -2,6 +2,13 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Team Vision](https://docs.google.com/document/d/1FzK2rlX_WtHDxGCoM256qxly6w3dewBicb2KbntNhM4/edit?pli=1#)
 
+# Downtime, Monitoring, Data Loss Policies
+You can find us in #team-bleed or #rogue by @teambleed. If you need a particular person's eyes on something, please still post in a public channel. For technical support, @shae, @chloe, @katie, @dave can help you. @jen can help with Rogue Admin or other non-technical things!
+
+[Rogue Monitoring](https://docs.google.com/document/d/1wO6OQbOv0z91F_oBsrrILZct3wuYGJ_lbRjaOi_WMks/edit?usp=sharing)
+
+[Rogue Dependents & Dependencies](https://docs.google.com/document/d/1-H-7pn2o6q6P6EO1xkjGMujvGb6JzzuRY24n4ITKfXQ/edit)
+
 # Scripts
 [Script Documentation Template](https://docs.google.com/document/d/1RVYUSDhj41cmcbRbIXbbN_hP0MA2o37dUKh7MC3ZYiw/edit)
 
@@ -39,9 +46,6 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Gambit/Rogue User Flow](https://www.lucidchart.com/documents/edit/ba193631-9782-45b1-a2d6-c0d0758f01a3#)
 
-[Rogue Monitoring](https://docs.google.com/document/d/1wO6OQbOv0z91F_oBsrrILZct3wuYGJ_lbRjaOi_WMks/edit?usp=sharing)
-
-[Rogue Dependents & Dependencies](https://docs.google.com/document/d/1-H-7pn2o6q6P6EO1xkjGMujvGb6JzzuRY24n4ITKfXQ/edit)
 # Meeting Notes
 [Rogue Sunset Meeting](https://docs.google.com/document/d/1hYLtrjqYtzvwsZfhm4OxCUzfn8gsZ8SgnOU7iQ1BqCY/edit#)
 

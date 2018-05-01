@@ -23,6 +23,7 @@ Here are some frequently used documents, but there are more in [this Google Driv
 
 [Rogue --> Quasar Re-send](https://docs.google.com/document/d/1-N135h-nRF6i10ReXdCl-bUJOaN6hespbNWQ4aBcges/edit) 
 
+[Change `default` image `url` to `null`](https://docs.google.com/document/d/1u0APeYZAV3HqitzRVl-0irO-DGYrX673vmop24a6nfQ/edit)
 # User Documentation
 [Rogue Admin 101](https://docs.google.com/document/d/1wpwwSWmYBIXwt5RKVCJkBZIMDXyZRza22527CW6eTdY/edit#)
 

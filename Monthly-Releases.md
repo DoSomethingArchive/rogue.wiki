@@ -1,6 +1,24 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Rogue app. 
 
+## April 2018
+* Front end components are now updated to use v3 endpoints.
+* Command to re-send posts and signups within a given date range (or all, if none given) to Quasar
+  * Dates are based on the `updated_at` timestamps on the posts and signups
+* [`v2/posts` quantity bug fixed!](https://github.com/DoSomething/rogue/pull/675) fixed!
+* Updates `v3` endpoints for consistency 
+  * Updates `v3/post/{post}/reactions` to `v3/posts/{post}/reactions`
+  * Updates `v3/reviews` to `v3/posts/{post}/reviews`
+* `v3/posts` Status Validation Update
+  * Allows you to pass status when updating a post
+  * Conditionally validates status based on post type
+* Command to delete records created by Runscope and Ghost Inspector scheduled to run every hour at the 20th minute 
+* `/v3/signups/:signup_id?include=posts` bug fixed 
+  * Bug: when hitting the above endpoint, the first signup (and its posts) were always returned instead of the one identified by `:signup_id` in the endpoint (if you didn’t use `?include=posts`, then the endpoint worked fine). More details in the PR [here](https://github.com/DoSomething/rogue/pull/689).
+* The “Good Photo” tag is now “Good Submission”
+* New voter registration statuses are live in the Rogue database 
+* Added `max_width=5000,max_height_4000` to photo validation 
+
 ## March 2018 
 * Glide is shipped!
   * Unblocks the web team from editing images on the fly or adding member features to add filters or frames to their photos.

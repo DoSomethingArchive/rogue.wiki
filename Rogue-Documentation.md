@@ -30,7 +30,7 @@ You can find us in #team-bleed or #rogue by @teambleed. If you need a particular
 
 [Change sms-mobilecommons to sms as source in signups and posts tables (NOTE: this has been changed to the rogue:updatefield command below)](https://docs.google.com/document/d/1zDqOgnYbe1YdjIVEB9twUbYvoVSowIAnxMB-vkxjluM/edit)
 
-Update Signups and/or Posts
+[Update Signups and/or Posts](https://docs.google.com/document/d/1DdA3PPsX7HsyIuX73iqgFd09wvPYKovNQlaoV1LmO5M/edit)
 
 [Rogue --> Quasar Re-send](https://docs.google.com/document/d/1-N135h-nRF6i10ReXdCl-bUJOaN6hespbNWQ4aBcges/edit) 
 

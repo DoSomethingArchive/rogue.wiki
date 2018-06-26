@@ -30,7 +30,7 @@ You can find us in #team-bleed or #rogue by @teambleed. If you need a particular
 
 [Quantity on the Post](https://docs.google.com/document/d/1bUJgsmnX8EjeLI52JeQNdkwMoWq5uCVlAdv2H4UikYY/edit)
 
-[Change sms-mobilecommons to sms as source in signups and posts tables (NOTE: this has been changed to the rogue:updatefield command below)](https://docs.google.com/document/d/1zDqOgnYbe1YdjIVEB9twUbYvoVSowIAnxMB-vkxjluM/edit)
+[Change sms-mobilecommons to sms as source in signups and posts tables (NOTE: this has been changed to the rogue:updatefield AKA Update Signups and/or Posts command below)](https://docs.google.com/document/d/1zDqOgnYbe1YdjIVEB9twUbYvoVSowIAnxMB-vkxjluM/edit)
 
 [Update Signups and/or Posts](https://docs.google.com/document/d/1DdA3PPsX7HsyIuX73iqgFd09wvPYKovNQlaoV1LmO5M/edit)
 

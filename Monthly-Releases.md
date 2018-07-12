@@ -1,6 +1,17 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Rogue app. 
 
+## June 2018
+- Rogue now uses SQS queues (previously used Redis) so we can run bigger jobs without hitting a memory limit. 
+- The signups table in Rogue now has a `source_details` column.
+
+## May 2018
+- `GET /v3/posts` now only returns posts that are not tagged “Hide In Gallery” for non admins and non owners 
+- Refactored how we handle request permissions by implementing Laravel's permission policies
+- `remote_addr` in `posts` table in Rogue is removed and `0.0.0.0` is returned for all posts to not break anything 
+- When we delete a post using the v3 endpoint, we also purge the key on Fastly. 
+
+
 ## April 2018
 * Front end components are now updated to use v3 endpoints.
 * Command to re-send posts and signups within a given date range (or all, if none given) to Quasar

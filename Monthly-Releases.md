@@ -1,6 +1,15 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Rogue app. 
 
+## July 2018
+- The signups table in Rogue now has a `source_details` column.
+- `share-social` is now an accepted post type. 
+- All signup and post `source` values that are `NULL` are now updated to `phoenix-ashes`.
+- All calls to NS API in unit tests are now mocked.
+- `POST /v3/posts` endpoint now properly saving `why_participated` data on signup (bug!)
+- When using the `&include=siblings` param on `GET /v3/posts`, it now limits to 5 siblings. This was because some posts had many siblings and this was causing the inbox to timeout since it was so slow! 
+- When creating a post, you can now pass in a custom `created_at` date. This would be used in a case when we're importing data from the importer app (e.g. voter-reg posts, historical FB share posts, etc.).
+
 ## June 2018
 - Rogue now uses SQS queues (previously used Redis) so we can run bigger jobs without hitting a memory limit. 
 - The signups table in Rogue now has a `source_details` column.

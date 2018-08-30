@@ -12,6 +12,8 @@ You can find us in #team-bleed or #rogue by @teambleed. If you need a particular
 # Scripts
 [Script Documentation Template](https://docs.google.com/document/d/1RVYUSDhj41cmcbRbIXbbN_hP0MA2o37dUKh7MC3ZYiw/edit)
 
+[Force Delete Posts](https://docs.google.com/document/d/1IDXv4JZdZ1VW1KuKMe7nn_sGOxFBIuJuvkZIMnWWBB4/edit)
+
 [Bulk Review Posts](https://docs.google.com/document/d/1QhlfzliKnZ3qylHNffiWZs6-L1wfHU_4wmP39hjWYXg/edit)
 
 [GDPR Compliance Script](https://docs.google.com/document/d/1Rm_YWVVp1YnXdt5meHWoduUsbUtS2lZv7mzDNoTqtJE/edit)

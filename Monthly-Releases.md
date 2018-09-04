@@ -1,6 +1,11 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Rogue app. 
 
+## August 2018
+- You can now set a custom `created_at` date when creating a post via the POST v3/post API endpoint. This was made so that Chompy could import specific dates for Historical FB Shares. 
+- You can now filter by `created_at` via the v3 posts index.
+- Force Delete Script created to hard delete posts that have `type` `share-social` and the `source` `importer-client` to delete the Facebook posts that were imported via :chompy:. (Context, we were seeing a lot of duplicates being made so we made the fix and want to start from the top. We decided to just hard delete all the ones that have been imported).
+
 ## July 2018
 - The signups table in Rogue now has a `source_details` column.
 - `share-social` is now an accepted post type. 

@@ -1,6 +1,10 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Rogue app. 
 
+## October 2018
+- Increases the rate limit to allow each IP to request 30 new images per minute (up from 15).
+- Ran a load test on Rogue to understand thresholds when creating new signups and posts. Results [here](https://github.com/orgs/DoSomething/teams/team-bleed/discussions/29)! 
+
 ## September 2018
 - Upgrades php to 7.2
 

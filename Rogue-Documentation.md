@@ -12,6 +12,8 @@ You can find us in #team-bleed or #rogue by @teambleed. If you need a particular
 # Scripts
 [Script Documentation Template](https://docs.google.com/document/d/1RVYUSDhj41cmcbRbIXbbN_hP0MA2o37dUKh7MC3ZYiw/edit)
 
+[Legacy Campaign Import](https://docs.google.com/document/d/1Wa8CVD9vmrQY0xjNTTnGJ181UwC1CWPfI26yd13_hFg/edit)
+
 [Force Delete Posts](https://docs.google.com/document/d/1IDXv4JZdZ1VW1KuKMe7nn_sGOxFBIuJuvkZIMnWWBB4/edit)
 
 [Bulk Review Posts](https://docs.google.com/document/d/1QhlfzliKnZ3qylHNffiWZs6-L1wfHU_4wmP39hjWYXg/edit)

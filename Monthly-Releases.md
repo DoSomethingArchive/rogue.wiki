@@ -1,6 +1,20 @@
 # Overview
 In interest of transparency and making our team's work more accessible and digestible to the org, Team Bleed sends out a monthly update to staff (via email) summarizing the work we completed and why it is important to the org. In this email, we only include work done that is relevant to the org at large. Here, we'll post the monthly technical updates specific to the Rogue app. 
 
+## December 2018
+- Moved Faker to production deps & updated dependencies 
+- You can now filter v3 /posts and /signups by source e.g. /api/v3/posts?filter[source]=sms
+- Updated seeders with campaigns and removes Contentful ID functionality 
+- Returns dates as a string instead of an object with hitting GET /api/v3/campaigns and GET /api/v3/campaign/:campaign_id endpoints 
+- Updates viewAll method in PostPolicy to take into account clients with admin credentials. This fixed a bug where Gambit wasn’t receiving the full Post response because it didn’t allow the full response since there was no user.
+- Also adds a SignupPolicy so the SignupTransformer also uses the Gate for permission logic.
+- Configure New Relic extension in code and updated dependencies
+- If there is no $signup (it has been soft deleted and we don't have cascading deletes yet) when hitting the /posts?include=signup, don't call SignupTransformer
+- Fixed order of constraint/column deletion in old migration - fixed an issue running migrations in MariaDB that made it impossible to spin up a new Rogue database without a database dump made in MySQL.
+- Updates /campaigns endpoint to be able to do /campaigns?filter[id]=800
+  - Before, the v2 endpoint was /campaigns?ids=800 but changed it to be under filter to be more consistent with other endpoints.
+  - Updated front end to grab from updated endpoint.
+
 ## October 2018
 - Increases the rate limit to allow each IP to request 30 new images per minute (up from 15).
 - Ran a load test on Rogue to understand thresholds when creating new signups and posts. Results [here](https://github.com/orgs/DoSomething/teams/team-bleed/discussions/29)! 

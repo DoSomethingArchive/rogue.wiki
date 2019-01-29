@@ -14,7 +14,7 @@ You can find us in #team-bleed or #rogue by @teambleed. If you need a particular
 
 [Update Posts with Action Ids After Pre-Post Metadata Actions Import (below)](ttps://docs.google.com/document/d/1I3Vg-OHeoZDQf7bt7PQ49LFG8pZQiKg2iO6gJyOV9sk/edit)
 
-[Pre-Post Metadata Actions Import](https://docs.google.com/document/d/1DAlDPYSlwIS4d32JBKvaZX_QAJ_SbXEYOakyCiJuWeg/edit
+[Pre-Post Metadata Actions Import](https://docs.google.com/document/d/1DAlDPYSlwIS4d32JBKvaZX_QAJ_SbXEYOakyCiJuWeg/edit)
 
 [Update Signup and Post `campaign_id`s After Legacy Campaign Migration (below)](https://docs.google.com/document/d/1LJ8w-eXt58jYyvUOcNnXb6ezrClNOwy6pSpHux-8Ig4/edit)
 

@@ -12,7 +12,7 @@ You can find us in #team-bleed or #rogue by @teambleed. If you need a particular
 # Scripts
 [Script Documentation Template](https://docs.google.com/document/d/1RVYUSDhj41cmcbRbIXbbN_hP0MA2o37dUKh7MC3ZYiw/edit)
 
-[Update Posts with Action Ids After Pre-Post Metadata Actions Import (below)](https://docs.google.com/document/d/1I3Vg-OHeoZDQf7bt7PQ49LFG8pZQiKg2iO6gJyOV9sk/edit)
+[Update Posts with Action Ids After Pre-Post Metadata Actions Import (below)](ttps://docs.google.com/document/d/1I3Vg-OHeoZDQf7bt7PQ49LFG8pZQiKg2iO6gJyOV9sk/edit)
 
 [Pre-Post Metadata Actions Import](https://docs.google.com/document/d/1DAlDPYSlwIS4d32JBKvaZX_QAJ_SbXEYOakyCiJuWeg/edit
 
